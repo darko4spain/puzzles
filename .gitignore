@@ -1,0 +1,13 @@
+# Only gsmg/ is published for now; every other puzzle folder stays local.
+/*
+!/.gitignore
+!/gsmg/
+
+# gsmg/data/ holds third-party material (cloned repos, downloads, chat
+# exports, site captures, books). It stays local; see gsmg/data/SOURCES.md.
+/gsmg/data/*
+!/gsmg/data/SOURCES.md
+
+.DS_Store
+__pycache__/
+*.pyc

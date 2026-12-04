@@ -1,0 +1,338 @@
+[
+ {
+  "test": "T1 max-autocorr",
+  "object": "H",
+  "stat": 0.2381,
+  "p": 0.6891554222888556,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T2 max-col-IC",
+  "object": "H",
+  "stat": 0.22436,
+  "p": 0.5722138930534733,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T4 trigram-repeats",
+  "object": "H",
+  "stat": 13,
+  "p": 0.29463526823658814,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T5 longest-rep-sub",
+  "object": "H",
+  "stat": 4,
+  "p": 0.8120939530234883,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T1 max-autocorr",
+  "object": "M",
+  "stat": 0.18297,
+  "p": 0.030984507746126936,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T2 max-col-IC",
+  "object": "M",
+  "stat": 0.12745,
+  "p": 0.38630684657671166,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T4 trigram-repeats",
+  "object": "M",
+  "stat": 185,
+  "p": 0.7509624518774062,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T5 longest-rep-sub",
+  "object": "M",
+  "stat": 5,
+  "p": 0.9655172413793104,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T1 max-autocorr",
+  "object": "G",
+  "stat": 0.57229,
+  "p": 0.0004997501249375312,
+  "note": "",
+  "significant": true
+ },
+ {
+  "test": "T2 max-col-IC",
+  "object": "G",
+  "stat": 0.44921,
+  "p": 0.05847076461769116,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T4 trigram-repeats",
+  "object": "G",
+  "stat": 162,
+  "p": 0.000599970001499925,
+  "note": "",
+  "significant": true
+ },
+ {
+  "test": "T5 longest-rep-sub",
+  "object": "G",
+  "stat": 9,
+  "p": 0.8750624687656172,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T3 smoothness",
+  "object": "H",
+  "stat": 243,
+  "p": 0.9405529723513825,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T6 prime-idx chi2",
+  "object": "H",
+  "stat": 4.602,
+  "p": 0.8068596570171491,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T7 modal-gap-var",
+  "object": "H",
+  "stat": 3.722,
+  "p": 0.04769761511924404,
+  "note": "modal=b",
+  "significant": false
+ },
+ {
+  "test": "T3 smoothness",
+  "object": "M",
+  "stat": 1627,
+  "p": 0.607369631518424,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T6 prime-idx chi2",
+  "object": "M",
+  "stat": 4.91,
+  "p": 0.7690115494225289,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T7 modal-gap-var",
+  "object": "M",
+  "stat": 25.292,
+  "p": 0.4280785960701965,
+  "note": "modal=g",
+  "significant": false
+ },
+ {
+  "test": "T8 pointer-chi2",
+  "object": "H->M",
+  "stat": 11.012,
+  "p": 0.15964201789910504,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T8b pointer==H exact",
+  "object": "H->M",
+  "stat": false,
+  "p": 1.0,
+  "note": "exact; auto-significant if True",
+  "significant": false
+ },
+ {
+  "test": "T9 exact-transform",
+  "object": "H~M[0:91]",
+  "stat": "none",
+  "p": 1.0,
+  "note": "5 families/window, exact only",
+  "significant": false
+ },
+ {
+  "test": "T9 exact-transform",
+  "object": "H~M[239:330]",
+  "stat": "none",
+  "p": 1.0,
+  "note": "5 families/window, exact only",
+  "significant": false
+ },
+ {
+  "test": "T9 exact-transform",
+  "object": "H~M[479:570]",
+  "stat": "none",
+  "p": 1.0,
+  "note": "5 families/window, exact only",
+  "significant": false
+ },
+ {
+  "test": "T10 keyed-columnar",
+  "object": "w=10",
+  "stat": 0.014245,
+  "p": 0.25087456271864067,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T10 keyed-columnar",
+  "object": "w=15",
+  "stat": 0.014054,
+  "p": 0.45327336331834084,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T10 keyed-columnar",
+  "object": "w=19",
+  "stat": 0.013763,
+  "p": 0.7746126936531734,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T10 keyed-columnar",
+  "object": "w=30",
+  "stat": 0.013688,
+  "p": 0.862568715642179,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T10 keyed-columnar",
+  "object": "w=38",
+  "stat": 0.014128,
+  "p": 0.3183408295852074,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T10 keyed-columnar",
+  "object": "w=57",
+  "stat": 0.014109,
+  "p": 0.27136431784107945,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T11 skip-walk",
+  "object": "H over M",
+  "stat": 0.014313,
+  "p": 0.6436781609195402,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T12 max-MI scan",
+  "object": "H vs M",
+  "stat": 0.81593,
+  "p": 0.35728542914171657,
+  "note": "max over 480 offsets, null of max (500 perms)",
+  "significant": false
+ },
+ {
+  "test": "T13 freq-rank-rho",
+  "object": "H vs M",
+  "stat": 0.1167,
+  "p": 0.776161191940403,
+  "note": "marginal-only, two-sided via |rho|",
+  "significant": false
+ },
+ {
+  "test": "T14 MI grid~M",
+  "object": "G,M[0:196]",
+  "stat": 0.1295,
+  "p": 0.26508674566271684,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T14 MI grid~H",
+  "object": "G[0:91],H",
+  "stat": 0.23243,
+  "p": 0.34188290585470726,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T15 marked-idx in M",
+  "object": "25 cells",
+  "stat": 12.444,
+  "p": 0.15549222538873056,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T15 marked-idx in H",
+  "object": "11 cells",
+  "stat": 13.671,
+  "p": 0.05029748512574371,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T16 MI blob",
+  "object": "B1~M",
+  "stat": 0.77383,
+  "p": 0.09749512524373781,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T16 MI blob",
+  "object": "B1~H",
+  "stat": 0.51578,
+  "p": 0.9292035398230089,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T16 MI blob",
+  "object": "B2~M",
+  "stat": 0.08192,
+  "p": 0.5379731013449327,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T16 MI blob",
+  "object": "B2~H",
+  "stat": 0.56781,
+  "p": 0.5214739263036848,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T16 MI blob",
+  "object": "B3~M",
+  "stat": 0.71798,
+  "p": 0.36538173091345433,
+  "note": "",
+  "significant": false
+ },
+ {
+  "test": "T16 MI blob",
+  "object": "B3~H",
+  "stat": 0.5673,
+  "p": 0.8426078696065197,
+  "note": "",
+  "significant": false
+ }
+]
