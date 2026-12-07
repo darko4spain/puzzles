@@ -1,0 +1,171 @@
+{
+ "A": {
+  "cell_diffs": 0,
+  "spiral_same": true,
+  "markers_same": true,
+  "rows25": [
+   24,
+   68,
+   53,
+   71,
+   100,
+   164,
+   106,
+   104,
+   96,
+   120,
+   61,
+   43,
+   42,
+   8
+  ],
+  "cols25": [
+   2,
+   36,
+   81,
+   59,
+   144,
+   102,
+   176,
+   114,
+   43,
+   106,
+   103,
+   47,
+   29,
+   18
+  ],
+  "row7": 104,
+  "zrow7": 102,
+  "rm": 102,
+  "rows24": [
+   24,
+   68,
+   53,
+   71,
+   96,
+   156,
+   106,
+   31,
+   90,
+   114,
+   61,
+   43,
+   42,
+   8
+  ],
+  "cols24": [
+   2,
+   36,
+   81,
+   59,
+   71,
+   96,
+   162,
+   114,
+   43,
+   102,
+   103,
+   47,
+   29,
+   18
+  ]
+ },
+ "A2": {
+  "N": 86,
+  "z570": [
+   160,
+   163,
+   168,
+   172,
+   174,
+   176,
+   179,
+   180,
+   182
+  ],
+  "zr_eq_rm": [
+   163
+  ],
+  "r104": [
+   4,
+   83,
+   163
+  ],
+  "fam_fe": [
+   "ZR==rm"
+  ],
+  "fam_frac_other": 0.047058823529411764,
+  "rsal_frac": 0.046511627906976744
+ },
+ "B": {
+  "fe_unique": true,
+  "three": {
+   "yellow": 497,
+   "fefe": 73,
+   "blue": 490
+  }
+ },
+ "B2": {
+  "poster-first, FE uniform over all 0-bit cells": [
+   9,
+   86
+  ],
+  "poster-first, FE uniform over parity-consistent (odd s) 0-bit cells": [
+   2,
+   30
+  ],
+  "DBBI-first serial (FE must make slot 20|21)": [
+   2,
+   7
+  ],
+  "DBBI-first per-byte (FE must sit in byte 20)": [
+   2,
+   2
+  ]
+ },
+ "C": {
+  "minimal_sets": [
+   [
+    "odd s (marker lattice)",
+    "byte 20 (DBBI per-byte)"
+   ],
+   [
+    "odd s (marker lattice)",
+    "slot 20|21 (DBBI serial)",
+    "yellow byte <= 22 (speech 23/16/7 via per-byte)"
+   ],
+   [
+    "odd s (marker lattice)",
+    "slot 20|21 (DBBI serial)",
+    "Z = 570"
+   ],
+   [
+    "odd s (marker lattice)",
+    "yellow byte <= 22 (speech 23/16/7 via per-byte)",
+    "Z = 570"
+   ]
+  ],
+  "lattice_plus": {
+   "Z = 570": [
+    163,
+    179
+   ],
+   "yellow byte <= 22 (speech 23/16/7 via per-byte)": [
+    33,
+    35,
+    75,
+    77,
+    115,
+    141,
+    147,
+    163
+   ],
+   "slot 20|21 (DBBI serial)": [
+    155,
+    157,
+    163
+   ]
+  }
+ }
+}

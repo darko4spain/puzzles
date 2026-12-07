@@ -1,0 +1,105 @@
+
+====================================================================================================
+A. GEMINI KLASS vs CANONICAL POSTER (cell by cell), then the 104/102 statistic
+====================================================================================================
+Gemini KLASS: 196 cells, sha256(space-joined) 270210a8399adfbe; canonical (PNG) 270210a8399adfbe
+cell-by-cell disagreements (row-major): 0 []
+spiral orders identical (Gemini layer algorithm vs Round-61 walk): True
+marker lists identical (spiral idx, row, col, class): True | count 25
+orientation: row 0 = top of PNG, col 0 = left; spiral starts (0,0) and goes DOWN first in both
+
+prime-weighted ROW sums (25 markers, primes in spiral order): [24, 68, 53, 71, 100, 164, 106, 104, 96, 120, 61, 43, 42, 8]
+row 7 markers (prime, s, r, c, class): [(2, 7, 7, 0, 'blue'), (29, 79, 7, 12, 'yellow'), (73, 163, 7, 4, 'fefe')]
+row 7 sum = 104;  zero-class (yellow+FE) row sum = 102;  FE row-major index 14*7+4 = 102
+prime-weighted COLUMN sums: [2, 36, 81, 59, 144, 102, 176, 114, 43, 106, 103, 47, 29, 18]
+24-marker (no FE) row sums: [24, 68, 53, 71, 96, 156, 106, 31, 90, 114, 61, 43, 42, 8]   column sums: [2, 36, 81, 59, 71, 96, 162, 114, 43, 102, 103, 47, 29, 18]
+
+ROOT CAUSE of the Round-61 "not reproduced": no data disagreement. Round 61 summed marker COORDINATES
+  (e.g. its "zero-class row sum" = sum of row indices of the 9 yellow markers + FE row = 58+7 = 65),
+  whereas the claim is the sum of the PRIMES carried by the markers lying in FE's row. Round 61 lines 129-201 are wrong.
+
+====================================================================================================
+A2. CORRECTED COUNTERFACTUALS: move FE to every white non-marker cell, recompute primes and sums
+====================================================================================================
+candidate cells (white or FE, i.e. URL 0-bit, not an LSB marker): 86
+  Z = 570:              9  [160, 163, 168, 172, 174, 176, 179, 180, 182]
+  ZR == row-major:      1  [(163, 7, 4, 102)]
+  R  == 104:            3  [(4, 4, 0), (83, 3, 12), (163, 7, 4)]
+  all three:          [163]
+    570-cell s=160 (4,4) R=173 ZR=156 rm= 60
+    570-cell s=163 (7,4) R=104 ZR=102 rm=102
+    570-cell s=168 (9,7) R=193 ZR=152 rm=133
+    570-cell s=172 (7,9) R=110 ZR=108 rm=107
+    570-cell s=174 (5,9) R=243 ZR=243 rm= 79
+    570-cell s=176 (4,8) R=179 ZR=162 rm= 64
+    570-cell s=179 (4,5) R=179 ZR=162 rm= 61
+    570-cell s=180 (5,5) R=247 ZR=247 rm= 75
+    570-cell s=182 (7,5) R=114 ZR=112 rm=103
+
+calibration family: {R,ZR,BR,C,ZC,BC} x {row-major, col-major} = 12 self-index relations
+  FE satisfies ['ZR==rm'];  other cells satisfying >= 1: 4/85 = 0.047
+  exact-relation base rate P(ZR == rm) over all 86 cells: 1/86 = 0.0116
+  P(FE-row prime sum lands on a salient page number [29, 63, 91, 104, 169, 195, 285, 479, 570]): 4/86 = 0.047
+  with 0b/1b indices ("First or zero", creator #4105): 24 relations; FE satisfies ['ZR==rm0']; other cells >= 1: 10/85 = 0.118
+  joint: cells meeting >= 1 of the 24 self-index relations AND whose row or column prime sum is salient: [4, 110, 163] (3/86)
+
+====================================================================================================
+B. THE OFF-WHITE CELL AS A THIRD CLASS: physical projections
+====================================================================================================
+grid-area pixel colours (count): {'black': 488934, 'white': 467550, 'blue': 83700, 'yellow': 50400, 'fefe': 5625}
+FE tile (7,4) colours: [(5625, (254, 254, 254))]  -> exactly uniform; FE colour occurs nowhere else: True
+
+projection table (1/0) for the five palette colours:
+                     black   white    blue  yellow    fefe
+  dark (luma<128)        1       0       1       0       0
+  R<128                  1       0       1       0       0
+  G<128                  1       0       1       0       0
+  B>=128                 0       1       1       0       1
+DBBI parses (B=b, Y=be): ['BBBBYBBBYYBBBBYBBYYBBYB', 'BBBBYBBBYYBBBBYBBYYBBYY']
+  dark (luma<128) : URL bits on markers ok True; 25-marker serial seq[:23] BBBBYBBBYYBBBBYBBYYBYYY matches a DBBI parse: False;  prime split blue-side/other = 490/570
+  R<128           : URL bits on markers ok True; 25-marker serial seq[:23] BBBBYBBBYYBBBBYBBYYBYYY matches a DBBI parse: False;  prime split blue-side/other = 490/570
+  G<128           : URL bits on markers ok True; 25-marker serial seq[:23] BBBBYBBBYYBBBBYBBYYBYYY matches a DBBI parse: False;  prime split blue-side/other = 490/570
+  B>=128          : URL bits on markers ok False; 25-marker serial seq[:23] BBBBYBBBYYBBBBYBBYYBBYY matches a DBBI parse: True;  prime split blue-side/other = 563/497
+  dark (luma<128)  per-byte (any marker blue-side) BBBBYBBBYYBBBBYBBYYBYYB parse? False;  per-byte (LSB only) BBBBYBBBYYBBBBYBBYYBYYB parse? False
+  R<128            per-byte (any marker blue-side) BBBBYBBBYYBBBBYBBYYBYYB parse? False;  per-byte (LSB only) BBBBYBBBYYBBBBYBBYYBYYB parse? False
+  G<128            per-byte (any marker blue-side) BBBBYBBBYYBBBBYBBYYBYYB parse? False;  per-byte (LSB only) BBBBYBBBYYBBBBYBBYYBYYB parse? False
+  B>=128           per-byte (any marker blue-side) BBBBYBBBYYBBBBYBBYYBBYB parse? True;  per-byte (LSB only) BBBBYBBBYYBBBBYBBYYBYYB parse? False
+
+  => FE is the only marker on which the projections disagree: luma/R/G group it with yellow (the 570/490 split,
+     and the phase-1 bit 0); the blue channel alone groups it with blue (the DBBI "b"). On the 24 regular markers
+     every projection returns the URL LSB.
+  three-class sums: {'yellow': 497, 'fefe': 73, 'blue': 490} (two-class views: zero 570/blue 490 or yellow 497/non-yellow 563)
+
+====================================================================================================
+B2. HOW MUCH IS 570 = len(FAED) WORTH?  depends on construction order
+====================================================================================================
+  poster-first, FE uniform over all 0-bit cells                             9/ 86 = 0.105  -> 3.26 bits
+  poster-first, FE uniform over parity-consistent (odd s) 0-bit cells       2/ 30 = 0.067  -> 3.91 bits
+  DBBI-first serial (FE must make slot 20|21)                               2/  7 = 0.286  -> 1.81 bits
+  DBBI-first per-byte (FE must sit in byte 20)                              2/  2 = 1.000  -> -0.00 bits
+
+====================================================================================================
+C. PHYSICAL BIT PLACEMENT: which construction constraints select s = 163?
+====================================================================================================
+  byte 19 'a' 0x61 01100001 (LSB->blue): s152:b0=0 s153:b1=1 s154:b2=1 s155:b3=0* s156:b4=0 s157:b5=0* s158:b6=0 s159:b7=1
+  byte 20 'n' 0x6e 01101110 (LSB->yellow): s160:b0=0 s161:b1=1 s162:b2=1 s163:b3=0* s164:b4=1 s165:b5=1 s166:b6=1 s167:b7=0
+  byte 21 't' 0x74 01110100 (LSB->yellow): s168:b0=0 s169:b1=1 s170:b2=1 s171:b3=1 s172:b4=0 s173:b5=1 s174:b6=0 s175:b7=0
+  byte 22 'e' 0x65 01100101 (LSB->blue): s176:b0=0 s177:b1=1 s178:b2=1 s179:b3=0* s180:b4=0 s181:b5=1 s182:b6=0 s183:b7=1
+  (* = odd-index zero bit, i.e. a white cell on the markers' checkerboard class)
+
+  single constraints (cells out of 86):
+    white                                             86  
+    odd s (marker lattice)                            30  
+    slot 20|21 (DBBI serial)                           7  [152, 155, 156, 157, 158, 160, 163]
+    byte 20 (DBBI per-byte)                            2  [160, 163]
+    yellow byte <= 22 (speech 23/16/7 via per-byte)   26  
+    Z = 570                                            9  [160, 163, 168, 172, 174, 176, 179, 180, 182]
+    ZR == row-major                                    1  [163]
+    R == 104                                           3  [4, 83, 163]
+
+  minimal constraint sets (excluding the Gemini row relations) that leave exactly {163}:
+    odd s (marker lattice) + byte 20 (DBBI per-byte)
+    odd s (marker lattice) + slot 20|21 (DBBI serial) + yellow byte <= 22 (speech 23/16/7 via per-byte)
+    odd s (marker lattice) + slot 20|21 (DBBI serial) + Z = 570
+    odd s (marker lattice) + yellow byte <= 22 (speech 23/16/7 via per-byte) + Z = 570
+  lattice + one constraint: {'Z = 570': [163, 179], 'yellow byte <= 22 (speech 23/16/7 via per-byte)': [33, 35, 75, 77, 115, 141, 147, 163], 'slot 20|21 (DBBI serial)': [155, 157, 163]}

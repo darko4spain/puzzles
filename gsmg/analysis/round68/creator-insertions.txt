@@ -1,0 +1,175 @@
+# Creator-Authored Insertions — words added by the GSMG creator
+# Excludes transcript variants (online vs screenplay differences)
+# Total: 142 inserted words
+# Format: speech_pos | word | section | classification
+
+
+--- D_exchange ---
+    73  you                   SPEAKER_TAG: YOU: (marks Neo's line)
+    74  you                   NEO_DIALOGUE: absorbed into continuous stream
+    75  havent                NEO_DIALOGUE: absorbed into continuous stream
+    76  answered              NEO_DIALOGUE: absorbed into continuous stream
+    77  my                    NEO_DIALOGUE: absorbed into continuous stream
+    78  question              NEO_DIALOGUE: absorbed into continuous stream
+    79  me                    SPEAKER_TAG: ME: (marks Architect's response)
+
+--- E_earned_key ---
+    89  please                CREATOR_INSERTION: personal message (THE EARNED KEY)
+    90  if                    CREATOR_INSERTION: personal message (THE EARNED KEY)
+    91  you                   CREATOR_INSERTION: personal message (THE EARNED KEY)
+    92  find                  CREATOR_INSERTION: personal message (THE EARNED KEY)
+    93  a                     CREATOR_INSERTION: personal message (THE EARNED KEY)
+    94  way                   CREATOR_INSERTION: personal message (THE EARNED KEY)
+    95  to                    CREATOR_INSERTION: personal message (THE EARNED KEY)
+    96  complete              CREATOR_INSERTION: personal message (THE EARNED KEY)
+    97  the                   CREATOR_INSERTION: personal message (THE EARNED KEY)
+    98  last                  CREATOR_INSERTION: personal message (THE EARNED KEY)
+    99  part                  CREATOR_INSERTION: personal message (THE EARNED KEY)
+   100  of                    CREATOR_INSERTION: personal message (THE EARNED KEY)
+   101  the                   CREATOR_INSERTION: personal message (THE EARNED KEY)
+   102  puzzle                CREATOR_INSERTION: personal message (THE EARNED KEY)
+   103  take                  CREATOR_INSERTION: personal message (THE EARNED KEY)
+   104  the                   CREATOR_INSERTION: personal message (THE EARNED KEY)
+   105  private               CREATOR_INSERTION: personal message (THE EARNED KEY)
+   106  key                   CREATOR_INSERTION: personal message (THE EARNED KEY)
+   107  youve                 CREATOR_INSERTION: personal message (THE EARNED KEY)
+   108  earned                CREATOR_INSERTION: personal message (THE EARNED KEY)
+   109  it                    CREATOR_INSERTION: personal message (THE EARNED KEY)
+
+--- E_philosophy ---
+   110  but                   CREATOR_INSERTION: puzzle philosophy / personal appeal
+   111  please                CREATOR_INSERTION: puzzle philosophy / personal appeal
+   112  take                  CREATOR_INSERTION: puzzle philosophy / personal appeal
+   113  this                  CREATOR_INSERTION: puzzle philosophy / personal appeal
+   114  to                    CREATOR_INSERTION: puzzle philosophy / personal appeal
+   115  heart                 CREATOR_INSERTION: puzzle philosophy / personal appeal
+   116  that                  CREATOR_INSERTION: puzzle philosophy / personal appeal
+   117  what                  CREATOR_INSERTION: puzzle philosophy / personal appeal
+   118  a                     CREATOR_INSERTION: puzzle philosophy / personal appeal
+   119  wiseman               CREATOR_INSERTION: puzzle philosophy / personal appeal
+   120  above                 CREATOR_INSERTION: puzzle philosophy / personal appeal
+   121  hinted                CREATOR_INSERTION: puzzle philosophy / personal appeal
+   122  at                    CREATOR_INSERTION: puzzle philosophy / personal appeal
+   123  is                    CREATOR_INSERTION: puzzle philosophy / personal appeal
+   124  worth                 CREATOR_INSERTION: puzzle philosophy / personal appeal
+   125  hundred               CREATOR_INSERTION: puzzle philosophy / personal appeal
+   126  fourty                CREATOR_INSERTION: puzzle philosophy / personal appeal
+   127  of                    CREATOR_INSERTION: puzzle philosophy / personal appeal
+   128  the                   CREATOR_INSERTION: puzzle philosophy / personal appeal
+   129  investment            CREATOR_INSERTION: puzzle philosophy / personal appeal
+   130  thats                 CREATOR_INSERTION: puzzle philosophy / personal appeal
+   131  what                  CREATOR_INSERTION: puzzle philosophy / personal appeal
+   132  us                    CREATOR_INSERTION: puzzle philosophy / personal appeal
+   133  guys                  CREATOR_INSERTION: puzzle philosophy / personal appeal
+   134  at                    CREATOR_INSERTION: puzzle philosophy / personal appeal
+   135  gsmg                  CREATOR_INSERTION: puzzle philosophy / personal appeal
+   136  are                   CREATOR_INSERTION: puzzle philosophy / personal appeal
+   137  trying                CREATOR_INSERTION: puzzle philosophy / personal appeal
+   138  to                    CREATOR_INSERTION: puzzle philosophy / personal appeal
+   139  accomplish            CREATOR_INSERTION: puzzle philosophy / personal appeal
+   140  in                    CREATOR_INSERTION: puzzle philosophy / personal appeal
+   141  the                   CREATOR_INSERTION: puzzle philosophy / personal appeal
+   142  end                   CREATOR_INSERTION: puzzle philosophy / personal appeal
+
+--- E_plea ---
+   143  please                CREATOR_INSERTION: anti-hunting plea
+   144  just                  CREATOR_INSERTION: anti-hunting plea
+   145  help                  CREATOR_INSERTION: anti-hunting plea
+   146  us                    CREATOR_INSERTION: anti-hunting plea
+   147  build                 CREATOR_INSERTION: anti-hunting plea
+   148  it                    CREATOR_INSERTION: anti-hunting plea
+   149  instead               CREATOR_INSERTION: anti-hunting plea
+   150  of                    CREATOR_INSERTION: anti-hunting plea
+   151  just                  CREATOR_INSERTION: anti-hunting plea
+   152  waisting              CREATOR_INSERTION: anti-hunting plea
+   153  your                  CREATOR_INSERTION: anti-hunting plea
+   154  lifetime              CREATOR_INSERTION: anti-hunting plea
+   155  by                    CREATOR_INSERTION: anti-hunting plea
+   156  hunting               CREATOR_INSERTION: anti-hunting plea
+   157  for                   CREATOR_INSERTION: anti-hunting plea
+   158  worthless             CREATOR_INSERTION: anti-hunting plea
+   159  prices                CREATOR_INSERTION: anti-hunting plea
+   160  and                   CREATOR_INSERTION: anti-hunting plea
+   161  throphies             CREATOR_INSERTION: anti-hunting plea
+   162  like                  CREATOR_INSERTION: anti-hunting plea
+   163  this                  CREATOR_INSERTION: anti-hunting plea
+
+--- F_challenge ---
+   164  im                    CREATOR_INSERTION: challenge taunt
+   165  sorry                 CREATOR_INSERTION: challenge taunt
+   166  to                    CREATOR_INSERTION: challenge taunt
+   167  tell                  CREATOR_INSERTION: challenge taunt
+   168  you                   CREATOR_INSERTION: challenge taunt
+   169  that                  CREATOR_INSERTION: challenge taunt
+   170  youve                 CREATOR_INSERTION: challenge taunt
+   171  come                  CREATOR_INSERTION: challenge taunt
+   172  this                  CREATOR_INSERTION: challenge taunt
+   173  far                   CREATOR_INSERTION: challenge taunt
+   174  but                   CREATOR_INSERTION: challenge taunt
+   175  youll                 CREATOR_INSERTION: challenge taunt
+   176  never                 CREATOR_INSERTION: challenge taunt
+   177  finish                CREATOR_INSERTION: challenge taunt
+   178  the                   CREATOR_INSERTION: challenge taunt
+   179  last                  CREATOR_INSERTION: challenge taunt
+   180  task                  CREATOR_INSERTION: challenge taunt
+   181  i                     CREATOR_INSERTION: challenge taunt
+   182  expect                CREATOR_INSERTION: challenge taunt
+   183  you                   CREATOR_INSERTION: challenge taunt
+   184  to                    CREATOR_INSERTION: challenge taunt
+   185  say                   CREATOR_INSERTION: challenge taunt
+   186  bullshit              CREATOR_INSERTION: retained from NEO's 'Bullshit' line
+
+--- G_denial ---
+   187  well                  CREATOR_INSERTION: conversational filler
+   202  not                   CREATOR_INSERTION: negation (reverses meaning)
+   211  restless              CREATOR_INSERTION: (part of 'a restless soul')
+   212  soul                  CREATOR_INSERTION: (part of 'a restless soul')
+
+--- H_return ---
+   233  codes                 CREATOR_INSERTION: 'Source'→'source codes'
+   242  hopefully             CREATOR_INSERTION: hedging word
+
+--- I_selection ---
+   263  and                   CREATOR_INSERTION: conjunction
+   264  or                    CREATOR_INSERTION: conjunction
+   267  passwords             CREATOR_INSERTION: passwords
+   271  actual                CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   272  private               CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   273  key                   CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   274  note                  CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   275  that                  CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   276  also                  CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   277  brute                 CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   278  forcing               CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   279  might                 CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   280  be                    CREATOR_INSERTION: puzzle instruction (brute-force hint)
+   281  required              CREATOR_INSERTION: puzzle instruction (brute-force hint)
+
+--- J_consequences ---
+   305  will                  CREATOR_INSERTION: (part of 'your will to live and')
+   306  to                    CREATOR_INSERTION: (part of 'your will to live and')
+   307  live                  CREATOR_INSERTION: (part of 'your will to live and')
+   308  and                   CREATOR_INSERTION: (part of 'your will to live and')
+   320  self                  CREATOR_INSERTION: doubled 'self' (humorous)
+
+--- K_signoff ---
+   321  good                  CREATOR_INSERTION: farewell sign-off
+   322  luck                  CREATOR_INSERTION: farewell sign-off
+   323  nevertheless          CREATOR_INSERTION: farewell sign-off
+   324  i                     CREATOR_INSERTION: farewell sign-off
+   325  really                CREATOR_INSERTION: farewell sign-off
+   326  hope                  CREATOR_INSERTION: farewell sign-off
+   327  youre                 CREATOR_INSERTION: farewell sign-off
+   328  the                   CREATOR_INSERTION: farewell sign-off
+   329  one                   CREATOR_INSERTION: farewell sign-off
+   330  ciao                  CREATOR_INSERTION: farewell sign-off
+   331  bella                 CREATOR_INSERTION: farewell sign-off
+   332  o                     CREATOR_INSERTION: farewell sign-off
+
+
+# === INSERTION STREAM (continuous text, 142 words) ===
+you you havent answered my question me please if you find a way to complete the last part of the puzzle take the private key youve earned it but please take this to heart that what a wiseman above hinted at is worth hundred fourty of the investment thats what us guys at gsmg are trying to accomplish in the end please just help us build it instead of just waisting your lifetime by hunting for worthless prices and throphies like this im sorry to tell you that youve come this far but youll never finish the last task i expect you to say bullshit well not restless soul codes hopefully and or passwords actual private key note that also brute forcing might be required will to live and self good luck nevertheless i really hope youre the one ciao bella o
+
+# Character count: 614
+# Word count: 142
+# SHA256(concat): 84e2ca5f5eea4a4752224df376ded18508eae0e1205f8a58a03ec118867399d0

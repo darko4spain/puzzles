@@ -1,0 +1,26 @@
+gsmg_pos	gsmg_word	screenplay_pos	screenplay_word	section	classification	note
+17	this	82	the	C_anomaly	CREATOR_SUBSTITUTION	CREATOR_SUB: the→this
+18	puzzle	83	Matrix	C_anomaly	CREATOR_SUBSTITUTION	CREATOR_SUB: Matrix→puzzle (domain swap)
+26	which	91	that	C_anomaly	TRANSCRIPT_VARIANT	TRANSCRIPT_VARIANT: 'which' vs 'that' (online variant)
+52	sedulously	116	assiduously	C_anomaly	TRANSCRIPT_VARIANT	TRANSCRIPT_VARIANT: assiduously→sedulously (mishearing)
+53	avoid	117	avoided	C_anomaly	TRANSCRIPT_VARIANT	TRANSCRIPT_VARIANT: avoided→avoid (infinitive form)
+205	last	447	sixth	G_denial	CREATOR_SUBSTITUTION	CREATOR_SUB: sixth→last
+207	i	449	we	G_denial	CREATOR_SUBSTITUTION	CREATOR_SUB: we→i (persona swap)
+210	a	452	it	G_denial	CREATOR_SUBSTITUTION	CREATOR_SUB: it→a restless soul
+214	i	454	we	G_denial	CREATOR_SUBSTITUTION	CREATOR_SUB: we→i (persona swap)
+225	you	465	One	H_return	CREATOR_SUBSTITUTION	CREATOR_SUB: One→you (domain swap)
+227	now	467	to	H_return	CREATOR_SUBSTITUTION	CREATOR_SUB: word-order swap (film: 'to now' → GSMG: 'now to')
+228	to	468	now	H_return	CREATOR_SUBSTITUTION	CREATOR_SUB: word-order swap continued
+247	basics	485	program	H_return	CREATOR_SUBSTITUTION	CREATOR_SUB: program→basics
+257	over	495	the	I_selection	CREATOR_SUBSTITUTION	CREATOR_SUB: 'from the Matrix'→'from over'
+260	ciphers	499	individuals	I_selection	CREATOR_SUBSTITUTION	CREATOR_SUB: individuals→ciphers (23 preserved)
+262	encryptions	501	female	I_selection	CREATOR_SUBSTITUTION	CREATOR_SUB: female→encryptions (16 preserved)
+266	intertwined	503	male	I_selection	CREATOR_SUBSTITUTION	CREATOR_SUB: male→intertwined (7 preserved)
+269	find	505	rebuild	I_selection	CREATOR_SUBSTITUTION	CREATOR_SUB: rebuild→find
+270	the	506	Zion	I_selection	CREATOR_SUBSTITUTION	CREATOR_SUB: Zion→the actual private key... (THE ACTUAL KEY)
+296	your	521	everyone	J_consequences	CREATOR_SUBSTITUTION	CREATOR_SUB: everyone→your (humorous degradation)
+297	willpower	522	connected	J_consequences	CREATOR_SUBSTITUTION	CREATOR_SUB: connected→willpower
+304	your	532	Zion	J_consequences	CREATOR_SUBSTITUTION	CREATOR_SUB: Zion→your will to live and
+317	entireness	541	entire	J_consequences	CREATOR_SUBSTITUTION	CREATOR_SUB: entire→entireness (neologism)
+318	of	542	human	J_consequences	CREATOR_SUBSTITUTION	CREATOR_SUB: human→of
+319	yourself	543	race	J_consequences	CREATOR_SUBSTITUTION	CREATOR_SUB: race→yourself

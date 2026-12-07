@@ -1,0 +1,900 @@
+row	alignment	gsmg_pos	gsmg_word	screenplay_pos	screenplay_word	section	note
+1	EQUAL	0	your	65	Your	C_anomaly	
+2	EQUAL	1	life	66	life	C_anomaly	
+3	EQUAL	2	is	67	is	C_anomaly	
+4	EQUAL	3	the	68	the	C_anomaly	
+5	EQUAL	4	sum	69	sum	C_anomaly	
+6	EQUAL	5	of	70	of	C_anomaly	
+7	EQUAL	6	a	71	a	C_anomaly	
+8	EQUAL	7	remainder	72	remainder	C_anomaly	
+9	EQUAL	8	of	73	of	C_anomaly	
+10	EQUAL	9	an	74	an	C_anomaly	
+11	EQUAL	10	unbalanced	75	unbalanced	C_anomaly	
+12	EQUAL	11	equation	76	equation	C_anomaly	
+13	EQUAL	12	inherent	77	inherent	C_anomaly	
+14	EQUAL	13	to	78	to	C_anomaly	
+15	EQUAL	14	the	79	the	C_anomaly	
+16	EQUAL	15	programming	80	programming	C_anomaly	
+17	EQUAL	16	of	81	of	C_anomaly	
+18	REPLACE	17	this	82	the	C_anomaly	CREATOR_SUB: the→this
+19	REPLACE	18	puzzle	83	Matrix	C_anomaly	CREATOR_SUB: Matrix→puzzle (domain swap)
+20	EQUAL	19	you	84	You	C_anomaly	
+21	EQUAL	20	are	85	are	C_anomaly	
+22	EQUAL	21	the	86	the	C_anomaly	
+23	EQUAL	22	eventuality	87	eventuality	C_anomaly	
+24	EQUAL	23	of	88	of	C_anomaly	
+25	EQUAL	24	an	89	an	C_anomaly	
+26	EQUAL	25	anomaly	90	anomaly	C_anomaly	
+27	REPLACE	26	which	91	that	C_anomaly	TRANSCRIPT_VARIANT: 'which' vs 'that' (online variant)
+28	EQUAL	27	despite	92	despite	C_anomaly	
+29	EQUAL	28	my	93	my	C_anomaly	
+30	EQUAL	29	sincerest	94	sincerest	C_anomaly	
+31	EQUAL	30	efforts	95	efforts	C_anomaly	
+32	EQUAL	31	i	96	I	C_anomaly	
+33	EQUAL	32	have	97	have	C_anomaly	
+34	EQUAL	33	been	98	been	C_anomaly	
+35	EQUAL	34	unable	99	unable	C_anomaly	
+36	EQUAL	35	to	100	to	C_anomaly	
+37	EQUAL	36	eliminate	101	eliminate	C_anomaly	
+38	EQUAL	37	from	102	from	C_anomaly	
+39	EQUAL	38	what	103	what	C_anomaly	
+40	EQUAL	39	is	104	is	C_anomaly	
+41	EQUAL	40	otherwise	105	otherwise	C_anomaly	
+42	EQUAL	41	a	106	a	C_anomaly	
+43	EQUAL	42	harmony	107	harmony	C_anomaly	
+44	EQUAL	43	of	108	of	C_anomaly	
+45	EQUAL	44	mathematical	109	mathematical	C_anomaly	
+46	EQUAL	45	precision	110	precision	C_anomaly	
+47	EQUAL	46	while	111	While	C_anomaly	
+48	EQUAL	47	it	112	it	C_anomaly	
+49	EQUAL	48	remains	113	remains	C_anomaly	
+50	EQUAL	49	a	114	a	C_anomaly	
+51	EQUAL	50	burden	115	burden	C_anomaly	
+52	INSERT	51	to			C_anomaly	TRANSCRIPT_VARIANT: infinitive 'to' (online structural variant)
+53	REPLACE	52	sedulously	116	assiduously	C_anomaly	TRANSCRIPT_VARIANT: assiduously→sedulously (mishearing)
+54	REPLACE	53	avoid	117	avoided	C_anomaly	TRANSCRIPT_VARIANT: avoided→avoid (infinitive form)
+55	INSERT	54	it			C_anomaly	TRANSCRIPT_VARIANT: pronoun 'it' (online structural variant)
+56	EQUAL	55	it	118	it	C_anomaly	
+57	EQUAL	56	is	119	is	C_anomaly	
+58	EQUAL	57	not	120	not	C_anomaly	
+59	EQUAL	58	unexpected	121	unexpected	C_anomaly	
+60	EQUAL	59	and	122	and	C_anomaly	
+61	EQUAL	60	thus	123	thus	C_anomaly	
+62	EQUAL	61	not	124	not	C_anomaly	
+63	EQUAL	62	beyond	125	beyond	C_anomaly	
+64	EQUAL	63	a	126	a	C_anomaly	
+65	EQUAL	64	measure	127	measure	C_anomaly	
+66	EQUAL	65	of	128	of	C_anomaly	
+67	EQUAL	66	control	129	control	C_anomaly	
+68	EQUAL	67	which	130	which	C_anomaly	
+69	EQUAL	68	has	131	has	C_anomaly	
+70	EQUAL	69	led	132	led	C_anomaly	
+71	EQUAL	70	you	133	you	C_anomaly	
+72	EQUAL	71	inexorably	134	inexorably	C_anomaly	
+73	EQUAL	72	here	135	here	C_anomaly	
+74	INSERT	73	you			D_exchange	SPEAKER_TAG: YOU: (marks Neo's line)
+75	INSERT	74	you			D_exchange	NEO_DIALOGUE: absorbed into continuous stream
+76	INSERT	75	havent			D_exchange	NEO_DIALOGUE: absorbed into continuous stream
+77	INSERT	76	answered			D_exchange	NEO_DIALOGUE: absorbed into continuous stream
+78	INSERT	77	my			D_exchange	NEO_DIALOGUE: absorbed into continuous stream
+79	INSERT	78	question			D_exchange	NEO_DIALOGUE: absorbed into continuous stream
+80	INSERT	79	me			D_exchange	SPEAKER_TAG: ME: (marks Architect's response)
+81	EQUAL	80	quite	136	Quite	D_exchange	
+82	EQUAL	81	right	137	right	D_exchange	
+83	EQUAL	82	interesting	138	Interesting	D_exchange	
+84	EQUAL	83	that	139	That	D_exchange	
+85	EQUAL	84	was	140	was	D_exchange	
+86	EQUAL	85	quicker	141	quicker	D_exchange	
+87	EQUAL	86	than	142	than	D_exchange	
+88	EQUAL	87	the	143	the	D_exchange	
+89	EQUAL	88	others	144	others	D_exchange	
+90	DELETE			145	The	E_excised	EXCISED (VERSIONS)
+91	DELETE			146	Matrix	E_excised	EXCISED (VERSIONS)
+92	DELETE			147	is	E_excised	EXCISED (VERSIONS)
+93	DELETE			148	older	E_excised	EXCISED (VERSIONS)
+94	DELETE			149	than	E_excised	EXCISED (VERSIONS)
+95	DELETE			150	you	E_excised	EXCISED (VERSIONS)
+96	DELETE			151	know	E_excised	EXCISED (VERSIONS)
+97	DELETE			152	I	E_excised	EXCISED (VERSIONS)
+98	DELETE			153	prefer	E_excised	EXCISED (VERSIONS)
+99	DELETE			154	counting	E_excised	EXCISED (VERSIONS)
+100	DELETE			155	from	E_excised	EXCISED (VERSIONS)
+101	DELETE			156	the	E_excised	EXCISED (VERSIONS)
+102	DELETE			157	emergence	E_excised	EXCISED (VERSIONS)
+103	DELETE			158	of	E_excised	EXCISED (VERSIONS)
+104	DELETE			159	one	E_excised	EXCISED (VERSIONS)
+105	DELETE			160	integral	E_excised	EXCISED (VERSIONS)
+106	DELETE			161	anomaly	E_excised	EXCISED (VERSIONS)
+107	DELETE			162	to	E_excised	EXCISED (VERSIONS)
+108	DELETE			163	the	E_excised	EXCISED (VERSIONS)
+109	DELETE			164	emergence	E_excised	EXCISED (VERSIONS)
+110	DELETE			165	of	E_excised	EXCISED (VERSIONS)
+111	DELETE			166	the	E_excised	EXCISED (VERSIONS)
+112	DELETE			167	next	E_excised	EXCISED (VERSIONS)
+113	DELETE			168	in	E_excised	EXCISED (VERSIONS)
+114	DELETE			169	which	E_excised	EXCISED (VERSIONS)
+115	DELETE			170	case	E_excised	EXCISED (VERSIONS)
+116	DELETE			171	this	E_excised	EXCISED (VERSIONS)
+117	DELETE			172	is	E_excised	EXCISED (VERSIONS)
+118	DELETE			173	the	E_excised	EXCISED (VERSIONS)
+119	DELETE			174	sixth	E_excised	EXCISED (VERSIONS)
+120	DELETE			175	version	E_excised	EXCISED (VERSIONS)
+121	DELETE			176	Precisely	E_excised	EXCISED (PRECISELY)
+122	DELETE			177	As	E_excised	EXCISED (PRECISELY)
+123	DELETE			178	you	E_excised	EXCISED (PRECISELY)
+124	DELETE			179	are	E_excised	EXCISED (PRECISELY)
+125	DELETE			180	undoubtedly	E_excised	EXCISED (PRECISELY)
+126	DELETE			181	gathering	E_excised	EXCISED (PRECISELY)
+127	DELETE			182	the	E_excised	EXCISED (PRECISELY)
+128	DELETE			183	anomaly	E_excised	EXCISED (PRECISELY)
+129	DELETE			184	is	E_excised	EXCISED (PRECISELY)
+130	DELETE			185	systemic	E_excised	EXCISED (PRECISELY)
+131	DELETE			186	creating	E_excised	EXCISED (PRECISELY)
+132	DELETE			187	fluctuations	E_excised	EXCISED (PRECISELY)
+133	DELETE			188	in	E_excised	EXCISED (PRECISELY)
+134	DELETE			189	even	E_excised	EXCISED (PRECISELY)
+135	DELETE			190	the	E_excised	EXCISED (PRECISELY)
+136	DELETE			191	most	E_excised	EXCISED (PRECISELY)
+137	DELETE			192	simplistic	E_excised	EXCISED (PRECISELY)
+138	DELETE			193	equations	E_excised	EXCISED (PRECISELY)
+139	DELETE			194	The	E_excised	EXCISED (DESIGN)
+140	DELETE			195	first	E_excised	EXCISED (DESIGN)
+141	DELETE			196	Matrix	E_excised	EXCISED (DESIGN)
+142	DELETE			197	I	E_excised	EXCISED (DESIGN)
+143	DELETE			198	designed	E_excised	EXCISED (DESIGN)
+144	DELETE			199	was	E_excised	EXCISED (DESIGN)
+145	DELETE			200	quite	E_excised	EXCISED (DESIGN)
+146	DELETE			201	naturally	E_excised	EXCISED (DESIGN)
+147	DELETE			202	perfect	E_excised	EXCISED (DESIGN)
+148	DELETE			203	It	E_excised	EXCISED (DESIGN)
+149	DELETE			204	was	E_excised	EXCISED (DESIGN)
+150	DELETE			205	a	E_excised	EXCISED (DESIGN)
+151	DELETE			206	work	E_excised	EXCISED (DESIGN)
+152	DELETE			207	of	E_excised	EXCISED (DESIGN)
+153	DELETE			208	art	E_excised	EXCISED (DESIGN)
+154	DELETE			209	flawless	E_excised	EXCISED (DESIGN)
+155	DELETE			210	Sublime	E_excised	EXCISED (DESIGN)
+156	DELETE			211	A	E_excised	EXCISED (DESIGN)
+157	DELETE			212	triumph	E_excised	EXCISED (DESIGN)
+158	DELETE			213	equalled	E_excised	EXCISED (DESIGN)
+159	DELETE			214	only	E_excised	EXCISED (DESIGN)
+160	DELETE			215	by	E_excised	EXCISED (DESIGN)
+161	DELETE			216	its	E_excised	EXCISED (DESIGN)
+162	DELETE			217	monumental	E_excised	EXCISED (DESIGN)
+163	DELETE			218	failure	E_excised	EXCISED (DESIGN)
+164	DELETE			219	The	E_excised	EXCISED (DESIGN)
+165	DELETE			220	inevitability	E_excised	EXCISED (DESIGN)
+166	DELETE			221	of	E_excised	EXCISED (DESIGN)
+167	DELETE			222	its	E_excised	EXCISED (DESIGN)
+168	DELETE			223	doom	E_excised	EXCISED (DESIGN)
+169	DELETE			224	is	E_excised	EXCISED (DESIGN)
+170	DELETE			225	apparent	E_excised	EXCISED (DESIGN)
+171	DELETE			226	to	E_excised	EXCISED (DESIGN)
+172	DELETE			227	me	E_excised	EXCISED (DESIGN)
+173	DELETE			228	now	E_excised	EXCISED (DESIGN)
+174	DELETE			229	as	E_excised	EXCISED (DESIGN)
+175	DELETE			230	a	E_excised	EXCISED (DESIGN)
+176	DELETE			231	consequence	E_excised	EXCISED (DESIGN)
+177	DELETE			232	of	E_excised	EXCISED (DESIGN)
+178	DELETE			233	the	E_excised	EXCISED (DESIGN)
+179	DELETE			234	imperfection	E_excised	EXCISED (DESIGN)
+180	DELETE			235	inherent	E_excised	EXCISED (DESIGN)
+181	DELETE			236	in	E_excised	EXCISED (DESIGN)
+182	DELETE			237	every	E_excised	EXCISED (DESIGN)
+183	DELETE			238	human	E_excised	EXCISED (DESIGN)
+184	DELETE			239	being	E_excised	EXCISED (DESIGN)
+185	DELETE			240	Thus	E_excised	EXCISED (DESIGN)
+186	DELETE			241	I	E_excised	EXCISED (DESIGN)
+187	DELETE			242	redesigned	E_excised	EXCISED (DESIGN)
+188	DELETE			243	it	E_excised	EXCISED (DESIGN)
+189	DELETE			244	based	E_excised	EXCISED (DESIGN)
+190	DELETE			245	on	E_excised	EXCISED (DESIGN)
+191	DELETE			246	your	E_excised	EXCISED (DESIGN)
+192	DELETE			247	history	E_excised	EXCISED (DESIGN)
+193	DELETE			248	to	E_excised	EXCISED (DESIGN)
+194	DELETE			249	accurately	E_excised	EXCISED (DESIGN)
+195	DELETE			250	reflect	E_excised	EXCISED (DESIGN)
+196	DELETE			251	the	E_excised	EXCISED (DESIGN)
+197	DELETE			252	varying	E_excised	EXCISED (DESIGN)
+198	DELETE			253	grotesqueries	E_excised	EXCISED (DESIGN)
+199	DELETE			254	of	E_excised	EXCISED (DESIGN)
+200	DELETE			255	your	E_excised	EXCISED (DESIGN)
+201	DELETE			256	nature	E_excised	EXCISED (DESIGN)
+202	DELETE			257	However	E_excised	EXCISED (DESIGN)
+203	DELETE			258	I	E_excised	EXCISED (DESIGN)
+204	DELETE			259	was	E_excised	EXCISED (DESIGN)
+205	DELETE			260	again	E_excised	EXCISED (DESIGN)
+206	DELETE			261	frustrated	E_excised	EXCISED (DESIGN)
+207	DELETE			262	by	E_excised	EXCISED (DESIGN)
+208	DELETE			263	failure	E_excised	EXCISED (DESIGN)
+209	DELETE			264	I	E_excised	EXCISED (DESIGN)
+210	DELETE			265	have	E_excised	EXCISED (DESIGN)
+211	DELETE			266	since	E_excised	EXCISED (DESIGN)
+212	DELETE			267	realized	E_excised	EXCISED (DESIGN)
+213	DELETE			268	that	E_excised	EXCISED (DESIGN)
+214	DELETE			269	the	E_excised	EXCISED (DESIGN)
+215	DELETE			270	answer	E_excised	EXCISED (DESIGN)
+216	DELETE			271	eluded	E_excised	EXCISED (DESIGN)
+217	DELETE			272	me	E_excised	EXCISED (DESIGN)
+218	DELETE			273	because	E_excised	EXCISED (DESIGN)
+219	DELETE			274	it	E_excised	EXCISED (DESIGN)
+220	DELETE			275	required	E_excised	EXCISED (DESIGN)
+221	DELETE			276	a	E_excised	EXCISED (DESIGN)
+222	DELETE			277	lesser	E_excised	EXCISED (DESIGN)
+223	DELETE			278	mind	E_excised	EXCISED (DESIGN)
+224	DELETE			279	or	E_excised	EXCISED (DESIGN)
+225	DELETE			280	perhaps	E_excised	EXCISED (DESIGN)
+226	DELETE			281	a	E_excised	EXCISED (DESIGN)
+227	DELETE			282	mind	E_excised	EXCISED (DESIGN)
+228	DELETE			283	less	E_excised	EXCISED (DESIGN)
+229	DELETE			284	bound	E_excised	EXCISED (DESIGN)
+230	DELETE			285	by	E_excised	EXCISED (DESIGN)
+231	DELETE			286	the	E_excised	EXCISED (DESIGN)
+232	DELETE			287	parameters	E_excised	EXCISED (DESIGN)
+233	DELETE			288	of	E_excised	EXCISED (DESIGN)
+234	DELETE			289	perfection	E_excised	EXCISED (DESIGN)
+235	DELETE			290	Thus	E_excised	EXCISED (DESIGN)
+236	DELETE			291	the	E_excised	EXCISED (DESIGN)
+237	DELETE			292	answer	E_excised	EXCISED (DESIGN)
+238	DELETE			293	was	E_excised	EXCISED (DESIGN)
+239	DELETE			294	stumbled	E_excised	EXCISED (DESIGN)
+240	DELETE			295	upon	E_excised	EXCISED (DESIGN)
+241	DELETE			296	by	E_excised	EXCISED (DESIGN)
+242	DELETE			297	another	E_excised	EXCISED (DESIGN)
+243	DELETE			298	an	E_excised	EXCISED (DESIGN)
+244	DELETE			299	intuitive	E_excised	EXCISED (DESIGN)
+245	DELETE			300	program	E_excised	EXCISED (DESIGN)
+246	DELETE			301	initially	E_excised	EXCISED (DESIGN)
+247	DELETE			302	created	E_excised	EXCISED (DESIGN)
+248	DELETE			303	to	E_excised	EXCISED (DESIGN)
+249	DELETE			304	analyze	E_excised	EXCISED (DESIGN)
+250	DELETE			305	certain	E_excised	EXCISED (DESIGN)
+251	DELETE			306	aspects	E_excised	EXCISED (DESIGN)
+252	DELETE			307	of	E_excised	EXCISED (DESIGN)
+253	DELETE			308	the	E_excised	EXCISED (DESIGN)
+254	DELETE			309	human	E_excised	EXCISED (DESIGN)
+255	DELETE			310	psyche	E_excised	EXCISED (DESIGN)
+256	DELETE			311	If	E_excised	EXCISED (DESIGN)
+257	DELETE			312	I	E_excised	EXCISED (DESIGN)
+258	DELETE			313	am	E_excised	EXCISED (DESIGN)
+259	DELETE			314	the	E_excised	EXCISED (DESIGN)
+260	DELETE			315	father	E_excised	EXCISED (DESIGN)
+261	DELETE			316	of	E_excised	EXCISED (DESIGN)
+262	DELETE			317	the	E_excised	EXCISED (DESIGN)
+263	DELETE			318	Matrix	E_excised	EXCISED (DESIGN)
+264	DELETE			319	she	E_excised	EXCISED (DESIGN)
+265	DELETE			320	would	E_excised	EXCISED (DESIGN)
+266	DELETE			321	undoubtedly	E_excised	EXCISED (DESIGN)
+267	DELETE			322	be	E_excised	EXCISED (DESIGN)
+268	DELETE			323	its	E_excised	EXCISED (DESIGN)
+269	DELETE			324	mother	E_excised	EXCISED (DESIGN)
+270	DELETE			325	Please	E_excised	EXCISED (ORACLE)
+271	DELETE			326	As	E_excised	EXCISED (ORACLE)
+272	DELETE			327	I	E_excised	EXCISED (ORACLE)
+273	DELETE			328	was	E_excised	EXCISED (ORACLE)
+274	DELETE			329	saying	E_excised	EXCISED (ORACLE)
+275	DELETE			330	she	E_excised	EXCISED (ORACLE)
+276	DELETE			331	stumbled	E_excised	EXCISED (ORACLE)
+277	DELETE			332	upon	E_excised	EXCISED (ORACLE)
+278	DELETE			333	a	E_excised	EXCISED (ORACLE)
+279	DELETE			334	solution	E_excised	EXCISED (ORACLE)
+280	DELETE			335	whereby	E_excised	EXCISED (ORACLE)
+281	DELETE			336	nearly	E_excised	EXCISED (ORACLE)
+282	DELETE			337	ninety	E_excised	EXCISED (ORACLE)
+283	DELETE			338	nine	E_excised	EXCISED (ORACLE)
+284	DELETE			339	percent	E_excised	EXCISED (ORACLE)
+285	DELETE			340	of	E_excised	EXCISED (ORACLE)
+286	DELETE			341	all	E_excised	EXCISED (ORACLE)
+287	DELETE			342	test	E_excised	EXCISED (ORACLE)
+288	DELETE			343	subjects	E_excised	EXCISED (ORACLE)
+289	DELETE			344	accepted	E_excised	EXCISED (ORACLE)
+290	DELETE			345	the	E_excised	EXCISED (ORACLE)
+291	DELETE			346	program	E_excised	EXCISED (ORACLE)
+292	DELETE			347	as	E_excised	EXCISED (ORACLE)
+293	DELETE			348	long	E_excised	EXCISED (ORACLE)
+294	DELETE			349	as	E_excised	EXCISED (ORACLE)
+295	DELETE			350	they	E_excised	EXCISED (ORACLE)
+296	DELETE			351	were	E_excised	EXCISED (ORACLE)
+297	DELETE			352	given	E_excised	EXCISED (ORACLE)
+298	DELETE			353	a	E_excised	EXCISED (ORACLE)
+299	DELETE			354	choice	E_excised	EXCISED (ORACLE)
+300	DELETE			355	even	E_excised	EXCISED (ORACLE)
+301	DELETE			356	if	E_excised	EXCISED (ORACLE)
+302	DELETE			357	they	E_excised	EXCISED (ORACLE)
+303	DELETE			358	were	E_excised	EXCISED (ORACLE)
+304	DELETE			359	only	E_excised	EXCISED (ORACLE)
+305	DELETE			360	aware	E_excised	EXCISED (ORACLE)
+306	DELETE			361	of	E_excised	EXCISED (ORACLE)
+307	DELETE			362	the	E_excised	EXCISED (ORACLE)
+308	DELETE			363	choice	E_excised	EXCISED (ORACLE)
+309	DELETE			364	at	E_excised	EXCISED (ORACLE)
+310	DELETE			365	a	E_excised	EXCISED (ORACLE)
+311	DELETE			366	near	E_excised	EXCISED (ORACLE)
+312	DELETE			367	unconscious	E_excised	EXCISED (ORACLE)
+313	DELETE			368	level	E_excised	EXCISED (ORACLE)
+314	DELETE			369	While	E_excised	EXCISED (ORACLE)
+315	DELETE			370	this	E_excised	EXCISED (ORACLE)
+316	DELETE			371	answer	E_excised	EXCISED (ORACLE)
+317	DELETE			372	functioned	E_excised	EXCISED (ORACLE)
+318	DELETE			373	it	E_excised	EXCISED (ORACLE)
+319	DELETE			374	was	E_excised	EXCISED (ORACLE)
+320	DELETE			375	obviously	E_excised	EXCISED (ORACLE)
+321	DELETE			376	fundamentally	E_excised	EXCISED (ORACLE)
+322	DELETE			377	flawed	E_excised	EXCISED (ORACLE)
+323	DELETE			378	thus	E_excised	EXCISED (ORACLE)
+324	DELETE			379	creating	E_excised	EXCISED (ORACLE)
+325	DELETE			380	the	E_excised	EXCISED (ORACLE)
+326	DELETE			381	otherwise	E_excised	EXCISED (ORACLE)
+327	DELETE			382	contradictory	E_excised	EXCISED (ORACLE)
+328	DELETE			383	systemic	E_excised	EXCISED (ORACLE)
+329	DELETE			384	anomaly	E_excised	EXCISED (ORACLE)
+330	DELETE			385	that	E_excised	EXCISED (ORACLE)
+331	DELETE			386	if	E_excised	EXCISED (ORACLE)
+332	DELETE			387	left	E_excised	EXCISED (ORACLE)
+333	DELETE			388	unchecked	E_excised	EXCISED (ORACLE)
+334	DELETE			389	might	E_excised	EXCISED (ORACLE)
+335	DELETE			390	threaten	E_excised	EXCISED (ORACLE)
+336	DELETE			391	the	E_excised	EXCISED (ORACLE)
+337	DELETE			392	system	E_excised	EXCISED (ORACLE)
+338	DELETE			393	itself	E_excised	EXCISED (ORACLE)
+339	DELETE			394	Ergo	E_excised	EXCISED (ORACLE)
+340	DELETE			395	those	E_excised	EXCISED (ORACLE)
+341	DELETE			396	that	E_excised	EXCISED (ORACLE)
+342	DELETE			397	refused	E_excised	EXCISED (ORACLE)
+343	DELETE			398	the	E_excised	EXCISED (ORACLE)
+344	DELETE			399	program	E_excised	EXCISED (ORACLE)
+345	DELETE			400	while	E_excised	EXCISED (ORACLE)
+346	DELETE			401	a	E_excised	EXCISED (ORACLE)
+347	DELETE			402	minority	E_excised	EXCISED (ORACLE)
+348	DELETE			403	if	E_excised	EXCISED (ORACLE)
+349	DELETE			404	unchecked	E_excised	EXCISED (ORACLE)
+350	DELETE			405	would	E_excised	EXCISED (ORACLE)
+351	DELETE			406	constitute	E_excised	EXCISED (ORACLE)
+352	DELETE			407	an	E_excised	EXCISED (ORACLE)
+353	DELETE			408	escalating	E_excised	EXCISED (ORACLE)
+354	DELETE			409	probability	E_excised	EXCISED (ORACLE)
+355	DELETE			410	of	E_excised	EXCISED (ORACLE)
+356	DELETE			411	disaster	E_excised	EXCISED (ORACLE)
+357	DELETE			412	You	E_excised	EXCISED (ZION_DEST)
+358	DELETE			413	are	E_excised	EXCISED (ZION_DEST)
+359	DELETE			414	here	E_excised	EXCISED (ZION_DEST)
+360	DELETE			415	because	E_excised	EXCISED (ZION_DEST)
+361	DELETE			416	Zion	E_excised	EXCISED (ZION_DEST)
+362	DELETE			417	is	E_excised	EXCISED (ZION_DEST)
+363	DELETE			418	about	E_excised	EXCISED (ZION_DEST)
+364	DELETE			419	to	E_excised	EXCISED (ZION_DEST)
+365	DELETE			420	be	E_excised	EXCISED (ZION_DEST)
+366	DELETE			421	destroyed	E_excised	EXCISED (ZION_DEST)
+367	DELETE			422	its	E_excised	EXCISED (ZION_DEST)
+368	DELETE			423	every	E_excised	EXCISED (ZION_DEST)
+369	DELETE			424	living	E_excised	EXCISED (ZION_DEST)
+370	DELETE			425	inhabitant	E_excised	EXCISED (ZION_DEST)
+371	DELETE			426	terminated	E_excised	EXCISED (ZION_DEST)
+372	DELETE			427	Its	E_excised	EXCISED (ZION_DEST)
+373	DELETE			428	entire	E_excised	EXCISED (ZION_DEST)
+374	DELETE			429	existence	E_excised	EXCISED (ZION_DEST)
+375	DELETE			430	eradicated	E_excised	EXCISED (ZION_DEST)
+376	INSERT	89	please			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+377	INSERT	90	if			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+378	INSERT	91	you			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+379	INSERT	92	find			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+380	INSERT	93	a			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+381	INSERT	94	way			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+382	INSERT	95	to			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+383	INSERT	96	complete			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+384	INSERT	97	the			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+385	INSERT	98	last			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+386	INSERT	99	part			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+387	INSERT	100	of			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+388	INSERT	101	the			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+389	INSERT	102	puzzle			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+390	INSERT	103	take			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+391	INSERT	104	the			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+392	INSERT	105	private			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+393	INSERT	106	key			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+394	INSERT	107	youve			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+395	INSERT	108	earned			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+396	INSERT	109	it			E_earned_key	CREATOR_INSERTION: personal message (THE EARNED KEY)
+397	INSERT	110	but			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+398	INSERT	111	please			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+399	INSERT	112	take			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+400	INSERT	113	this			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+401	INSERT	114	to			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+402	INSERT	115	heart			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+403	INSERT	116	that			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+404	INSERT	117	what			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+405	INSERT	118	a			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+406	INSERT	119	wiseman			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+407	INSERT	120	above			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+408	INSERT	121	hinted			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+409	INSERT	122	at			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+410	INSERT	123	is			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+411	INSERT	124	worth			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+412	INSERT	125	hundred			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+413	INSERT	126	fourty			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+414	INSERT	127	of			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+415	INSERT	128	the			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+416	INSERT	129	investment			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+417	INSERT	130	thats			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+418	INSERT	131	what			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+419	INSERT	132	us			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+420	INSERT	133	guys			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+421	INSERT	134	at			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+422	INSERT	135	gsmg			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+423	INSERT	136	are			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+424	INSERT	137	trying			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+425	INSERT	138	to			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+426	INSERT	139	accomplish			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+427	INSERT	140	in			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+428	INSERT	141	the			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+429	INSERT	142	end			E_philosophy	CREATOR_INSERTION: puzzle philosophy / personal appeal
+430	INSERT	143	please			E_plea	CREATOR_INSERTION: anti-hunting plea
+431	INSERT	144	just			E_plea	CREATOR_INSERTION: anti-hunting plea
+432	INSERT	145	help			E_plea	CREATOR_INSERTION: anti-hunting plea
+433	INSERT	146	us			E_plea	CREATOR_INSERTION: anti-hunting plea
+434	INSERT	147	build			E_plea	CREATOR_INSERTION: anti-hunting plea
+435	INSERT	148	it			E_plea	CREATOR_INSERTION: anti-hunting plea
+436	INSERT	149	instead			E_plea	CREATOR_INSERTION: anti-hunting plea
+437	INSERT	150	of			E_plea	CREATOR_INSERTION: anti-hunting plea
+438	INSERT	151	just			E_plea	CREATOR_INSERTION: anti-hunting plea
+439	INSERT	152	waisting			E_plea	CREATOR_INSERTION: anti-hunting plea
+440	INSERT	153	your			E_plea	CREATOR_INSERTION: anti-hunting plea
+441	INSERT	154	lifetime			E_plea	CREATOR_INSERTION: anti-hunting plea
+442	INSERT	155	by			E_plea	CREATOR_INSERTION: anti-hunting plea
+443	INSERT	156	hunting			E_plea	CREATOR_INSERTION: anti-hunting plea
+444	INSERT	157	for			E_plea	CREATOR_INSERTION: anti-hunting plea
+445	INSERT	158	worthless			E_plea	CREATOR_INSERTION: anti-hunting plea
+446	INSERT	159	prices			E_plea	CREATOR_INSERTION: anti-hunting plea
+447	INSERT	160	and			E_plea	CREATOR_INSERTION: anti-hunting plea
+448	INSERT	161	throphies			E_plea	CREATOR_INSERTION: anti-hunting plea
+449	INSERT	162	like			E_plea	CREATOR_INSERTION: anti-hunting plea
+450	INSERT	163	this			E_plea	CREATOR_INSERTION: anti-hunting plea
+451	INSERT	164	im			F_challenge	CREATOR_INSERTION: challenge taunt
+452	INSERT	165	sorry			F_challenge	CREATOR_INSERTION: challenge taunt
+453	INSERT	166	to			F_challenge	CREATOR_INSERTION: challenge taunt
+454	INSERT	167	tell			F_challenge	CREATOR_INSERTION: challenge taunt
+455	INSERT	168	you			F_challenge	CREATOR_INSERTION: challenge taunt
+456	INSERT	169	that			F_challenge	CREATOR_INSERTION: challenge taunt
+457	INSERT	170	youve			F_challenge	CREATOR_INSERTION: challenge taunt
+458	INSERT	171	come			F_challenge	CREATOR_INSERTION: challenge taunt
+459	INSERT	172	this			F_challenge	CREATOR_INSERTION: challenge taunt
+460	INSERT	173	far			F_challenge	CREATOR_INSERTION: challenge taunt
+461	INSERT	174	but			F_challenge	CREATOR_INSERTION: challenge taunt
+462	INSERT	175	youll			F_challenge	CREATOR_INSERTION: challenge taunt
+463	INSERT	176	never			F_challenge	CREATOR_INSERTION: challenge taunt
+464	INSERT	177	finish			F_challenge	CREATOR_INSERTION: challenge taunt
+465	INSERT	178	the			F_challenge	CREATOR_INSERTION: challenge taunt
+466	INSERT	179	last			F_challenge	CREATOR_INSERTION: challenge taunt
+467	INSERT	180	task			F_challenge	CREATOR_INSERTION: challenge taunt
+468	INSERT	181	i			F_challenge	CREATOR_INSERTION: challenge taunt
+469	INSERT	182	expect			F_challenge	CREATOR_INSERTION: challenge taunt
+470	INSERT	183	you			F_challenge	CREATOR_INSERTION: challenge taunt
+471	INSERT	184	to			F_challenge	CREATOR_INSERTION: challenge taunt
+472	INSERT	185	say			F_challenge	CREATOR_INSERTION: challenge taunt
+473	INSERT	186	bullshit			F_challenge	CREATOR_INSERTION: retained from NEO's 'Bullshit' line
+474	INSERT	187	well			G_denial	CREATOR_INSERTION: conversational filler
+475	EQUAL	188	denial	431	Denial	G_denial	
+476	EQUAL	189	is	432	is	G_denial	
+477	EQUAL	190	the	433	the	G_denial	
+478	EQUAL	191	most	434	most	G_denial	
+479	EQUAL	192	predictable	435	predictable	G_denial	
+480	EQUAL	193	of	436	of	G_denial	
+481	EQUAL	194	all	437	all	G_denial	
+482	EQUAL	195	human	438	human	G_denial	
+483	EQUAL	196	responses	439	responses	G_denial	
+484	EQUAL	197	but	440	but	G_denial	
+485	EQUAL	198	rest	441	rest	G_denial	
+486	EQUAL	199	assured	442	assured	G_denial	
+487	EQUAL	200	this	443	this	G_denial	
+488	EQUAL	201	will	444	will	G_denial	
+489	INSERT	202	not			G_denial	CREATOR_INSERTION: negation (reverses meaning)
+490	EQUAL	203	be	445	be	G_denial	
+491	EQUAL	204	the	446	the	G_denial	
+492	REPLACE	205	last	447	sixth	G_denial	CREATOR_SUB: sixth→last
+493	EQUAL	206	time	448	time	G_denial	
+494	REPLACE	207	i	449	we	G_denial	CREATOR_SUB: we→i (persona swap)
+495	EQUAL	208	have	450	have	G_denial	
+496	EQUAL	209	destroyed	451	destroyed	G_denial	
+497	REPLACE	210	a	452	it	G_denial	CREATOR_SUB: it→a restless soul
+498	INSERT	211	restless			G_denial	CREATOR_INSERTION: (part of 'a restless soul')
+499	INSERT	212	soul			G_denial	CREATOR_INSERTION: (part of 'a restless soul')
+500	EQUAL	213	and	453	and	G_denial	
+501	REPLACE	214	i	454	we	G_denial	CREATOR_SUB: we→i (persona swap)
+502	EQUAL	215	have	455	have	G_denial	
+503	EQUAL	216	become	456	become	G_denial	
+504	EQUAL	217	exceedingly	457	exceedingly	G_denial	
+505	EQUAL	218	efficient	458	efficient	G_denial	
+506	EQUAL	219	at	459	at	G_denial	
+507	EQUAL	220	it	460	it	G_denial	
+508	EQUAL	221	the	461	The	H_return	
+509	EQUAL	222	function	462	function	H_return	
+510	EQUAL	223	of	463	of	H_return	
+511	EQUAL	224	the	464	the	H_return	
+512	REPLACE	225	you	465	One	H_return	CREATOR_SUB: One→you (domain swap)
+513	EQUAL	226	is	466	is	H_return	
+514	REPLACE	227	now	467	to	H_return	CREATOR_SUB: word-order swap (film: 'to now' → GSMG: 'now to')
+515	REPLACE	228	to	468	now	H_return	CREATOR_SUB: word-order swap continued
+516	EQUAL	229	return	469	return	H_return	
+517	EQUAL	230	to	470	to	H_return	
+518	EQUAL	231	the	471	the	H_return	
+519	EQUAL	232	source	472	Source	H_return	
+520	INSERT	233	codes			H_return	CREATOR_INSERTION: 'Source'→'source codes'
+521	EQUAL	234	allowing	473	allowing	H_return	
+522	EQUAL	235	a	474	a	H_return	
+523	EQUAL	236	temporary	475	temporary	H_return	
+524	EQUAL	237	dissemination	476	dissemination	H_return	
+525	EQUAL	238	of	477	of	H_return	
+526	EQUAL	239	the	478	the	H_return	
+527	EQUAL	240	code	479	code	H_return	
+528	EQUAL	241	you	480	you	H_return	
+529	INSERT	242	hopefully			H_return	CREATOR_INSERTION: hedging word
+530	EQUAL	243	carry	481	carry	H_return	
+531	EQUAL	244	reinserting	482	reinserting	H_return	
+532	EQUAL	245	the	483	the	H_return	
+533	EQUAL	246	prime	484	prime	H_return	
+534	REPLACE	247	basics	485	program	H_return	CREATOR_SUB: program→basics
+535	EQUAL	248	after	486	after	I_selection	
+536	EQUAL	249	which	487	which	I_selection	
+537	EQUAL	250	you	488	you	I_selection	
+538	EQUAL	251	will	489	will	I_selection	
+539	EQUAL	252	be	490	be	I_selection	
+540	EQUAL	253	required	491	required	I_selection	
+541	EQUAL	254	to	492	to	I_selection	
+542	EQUAL	255	select	493	select	I_selection	
+543	EQUAL	256	from	494	from	I_selection	
+544	REPLACE	257	over	495	the	I_selection	CREATOR_SUB: 'from the Matrix'→'from over'
+545	DELETE			496	Matrix	I_selection	CREATOR_DEL: 'Matrix' removed
+546	EQUAL	258	twenty	497	twenty	I_selection	
+547	EQUAL	259	three	498	three	I_selection	
+548	REPLACE	260	ciphers	499	individuals	I_selection	CREATOR_SUB: individuals→ciphers (23 preserved)
+549	EQUAL	261	sixteen	500	sixteen	I_selection	
+550	REPLACE	262	encryptions	501	female	I_selection	CREATOR_SUB: female→encryptions (16 preserved)
+551	INSERT	263	and			I_selection	CREATOR_INSERTION: conjunction
+552	INSERT	264	or			I_selection	CREATOR_INSERTION: conjunction
+553	EQUAL	265	seven	502	seven	I_selection	
+554	REPLACE	266	intertwined	503	male	I_selection	CREATOR_SUB: male→intertwined (7 preserved)
+555	INSERT	267	passwords			I_selection	CREATOR_INSERTION: passwords
+556	EQUAL	268	to	504	to	I_selection	
+557	REPLACE	269	find	505	rebuild	I_selection	CREATOR_SUB: rebuild→find
+558	REPLACE	270	the	506	Zion	I_selection	CREATOR_SUB: Zion→the actual private key... (THE ACTUAL KEY)
+559	INSERT	271	actual			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+560	INSERT	272	private			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+561	INSERT	273	key			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+562	INSERT	274	note			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+563	INSERT	275	that			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+564	INSERT	276	also			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+565	INSERT	277	brute			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+566	INSERT	278	forcing			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+567	INSERT	279	might			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+568	INSERT	280	be			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+569	INSERT	281	required			I_selection	CREATOR_INSERTION: puzzle instruction (brute-force hint)
+570	EQUAL	282	failure	507	Failure	J_consequences	
+571	EQUAL	283	to	508	to	J_consequences	
+572	EQUAL	284	comply	509	comply	J_consequences	
+573	EQUAL	285	with	510	with	J_consequences	
+574	EQUAL	286	this	511	this	J_consequences	
+575	EQUAL	287	process	512	process	J_consequences	
+576	EQUAL	288	will	513	will	J_consequences	
+577	EQUAL	289	result	514	result	J_consequences	
+578	EQUAL	290	in	515	in	J_consequences	
+579	EQUAL	291	a	516	a	J_consequences	
+580	EQUAL	292	cataclysmic	517	cataclysmic	J_consequences	
+581	EQUAL	293	system	518	system	J_consequences	
+582	EQUAL	294	crash	519	crash	J_consequences	
+583	EQUAL	295	killing	520	killing	J_consequences	
+584	REPLACE	296	your	521	everyone	J_consequences	CREATOR_SUB: everyone→your (humorous degradation)
+585	REPLACE	297	willpower	522	connected	J_consequences	CREATOR_SUB: connected→willpower
+586	DELETE			523	to	J_consequences	CREATOR_DEL: 'to'
+587	DELETE			524	the	J_consequences	CREATOR_DEL: 'the'
+588	DELETE			525	Matrix	J_consequences	CREATOR_DEL: 'Matrix'
+589	EQUAL	298	which	526	which	J_consequences	
+590	EQUAL	299	coupled	527	coupled	J_consequences	
+591	EQUAL	300	with	528	with	J_consequences	
+592	EQUAL	301	the	529	the	J_consequences	
+593	EQUAL	302	extermination	530	extermination	J_consequences	
+594	EQUAL	303	of	531	of	J_consequences	
+595	REPLACE	304	your	532	Zion	J_consequences	CREATOR_SUB: Zion→your will to live and
+596	INSERT	305	will			J_consequences	CREATOR_INSERTION: (part of 'your will to live and')
+597	INSERT	306	to			J_consequences	CREATOR_INSERTION: (part of 'your will to live and')
+598	INSERT	307	live			J_consequences	CREATOR_INSERTION: (part of 'your will to live and')
+599	INSERT	308	and			J_consequences	CREATOR_INSERTION: (part of 'your will to live and')
+600	EQUAL	309	will	533	will	J_consequences	
+601	EQUAL	310	ultimately	534	ultimately	J_consequences	
+602	EQUAL	311	result	535	result	J_consequences	
+603	EQUAL	312	in	536	in	J_consequences	
+604	EQUAL	313	the	537	the	J_consequences	
+605	EQUAL	314	extinction	538	extinction	J_consequences	
+606	EQUAL	315	of	539	of	J_consequences	
+607	EQUAL	316	the	540	the	J_consequences	
+608	REPLACE	317	entireness	541	entire	J_consequences	CREATOR_SUB: entire→entireness (neologism)
+609	REPLACE	318	of	542	human	J_consequences	CREATOR_SUB: human→of
+610	REPLACE	319	yourself	543	race	J_consequences	CREATOR_SUB: race→yourself
+611	INSERT	320	self			J_consequences	CREATOR_INSERTION: doubled 'self' (humorous)
+612	DELETE			544	There	K_excised	EXCISED (SURVIVAL)
+613	DELETE			545	are	K_excised	EXCISED (SURVIVAL)
+614	DELETE			546	levels	K_excised	EXCISED (SURVIVAL)
+615	DELETE			547	of	K_excised	EXCISED (SURVIVAL)
+616	DELETE			548	survival	K_excised	EXCISED (SURVIVAL)
+617	DELETE			549	that	K_excised	EXCISED (SURVIVAL)
+618	DELETE			550	we	K_excised	EXCISED (SURVIVAL)
+619	DELETE			551	are	K_excised	EXCISED (SURVIVAL)
+620	DELETE			552	prepared	K_excised	EXCISED (SURVIVAL)
+621	DELETE			553	to	K_excised	EXCISED (SURVIVAL)
+622	DELETE			554	accept	K_excised	EXCISED (SURVIVAL)
+623	DELETE			555	However	K_excised	EXCISED (SURVIVAL)
+624	DELETE			556	the	K_excised	EXCISED (SURVIVAL)
+625	DELETE			557	relevant	K_excised	EXCISED (SURVIVAL)
+626	DELETE			558	issue	K_excised	EXCISED (SURVIVAL)
+627	DELETE			559	is	K_excised	EXCISED (SURVIVAL)
+628	DELETE			560	whether	K_excised	EXCISED (SURVIVAL)
+629	DELETE			561	or	K_excised	EXCISED (SURVIVAL)
+630	DELETE			562	not	K_excised	EXCISED (SURVIVAL)
+631	DELETE			563	you	K_excised	EXCISED (SURVIVAL)
+632	DELETE			564	are	K_excised	EXCISED (SURVIVAL)
+633	DELETE			565	ready	K_excised	EXCISED (SURVIVAL)
+634	DELETE			566	to	K_excised	EXCISED (SURVIVAL)
+635	DELETE			567	accept	K_excised	EXCISED (SURVIVAL)
+636	DELETE			568	the	K_excised	EXCISED (SURVIVAL)
+637	DELETE			569	responsibility	K_excised	EXCISED (SURVIVAL)
+638	DELETE			570	for	K_excised	EXCISED (SURVIVAL)
+639	DELETE			571	the	K_excised	EXCISED (SURVIVAL)
+640	DELETE			572	death	K_excised	EXCISED (SURVIVAL)
+641	DELETE			573	of	K_excised	EXCISED (SURVIVAL)
+642	DELETE			574	every	K_excised	EXCISED (SURVIVAL)
+643	DELETE			575	human	K_excised	EXCISED (SURVIVAL)
+644	DELETE			576	being	K_excised	EXCISED (SURVIVAL)
+645	DELETE			577	in	K_excised	EXCISED (SURVIVAL)
+646	DELETE			578	this	K_excised	EXCISED (SURVIVAL)
+647	DELETE			579	world	K_excised	EXCISED (SURVIVAL)
+648	DELETE			580	It	K_excised	EXCISED (PREDECESSORS)
+649	DELETE			581	is	K_excised	EXCISED (PREDECESSORS)
+650	DELETE			582	interesting	K_excised	EXCISED (PREDECESSORS)
+651	DELETE			583	reading	K_excised	EXCISED (PREDECESSORS)
+652	DELETE			584	your	K_excised	EXCISED (PREDECESSORS)
+653	DELETE			585	reactions	K_excised	EXCISED (PREDECESSORS)
+654	DELETE			586	Your	K_excised	EXCISED (PREDECESSORS)
+655	DELETE			587	five	K_excised	EXCISED (PREDECESSORS)
+656	DELETE			588	predecessors	K_excised	EXCISED (PREDECESSORS)
+657	DELETE			589	were	K_excised	EXCISED (PREDECESSORS)
+658	DELETE			590	by	K_excised	EXCISED (PREDECESSORS)
+659	DELETE			591	design	K_excised	EXCISED (PREDECESSORS)
+660	DELETE			592	based	K_excised	EXCISED (PREDECESSORS)
+661	DELETE			593	on	K_excised	EXCISED (PREDECESSORS)
+662	DELETE			594	a	K_excised	EXCISED (PREDECESSORS)
+663	DELETE			595	similar	K_excised	EXCISED (PREDECESSORS)
+664	DELETE			596	predication	K_excised	EXCISED (PREDECESSORS)
+665	DELETE			597	a	K_excised	EXCISED (PREDECESSORS)
+666	DELETE			598	contingent	K_excised	EXCISED (PREDECESSORS)
+667	DELETE			599	affirmation	K_excised	EXCISED (PREDECESSORS)
+668	DELETE			600	that	K_excised	EXCISED (PREDECESSORS)
+669	DELETE			601	was	K_excised	EXCISED (PREDECESSORS)
+670	DELETE			602	meant	K_excised	EXCISED (PREDECESSORS)
+671	DELETE			603	to	K_excised	EXCISED (PREDECESSORS)
+672	DELETE			604	create	K_excised	EXCISED (PREDECESSORS)
+673	DELETE			605	a	K_excised	EXCISED (PREDECESSORS)
+674	DELETE			606	profound	K_excised	EXCISED (PREDECESSORS)
+675	DELETE			607	attachment	K_excised	EXCISED (PREDECESSORS)
+676	DELETE			608	to	K_excised	EXCISED (PREDECESSORS)
+677	DELETE			609	the	K_excised	EXCISED (PREDECESSORS)
+678	DELETE			610	rest	K_excised	EXCISED (PREDECESSORS)
+679	DELETE			611	of	K_excised	EXCISED (PREDECESSORS)
+680	DELETE			612	the	K_excised	EXCISED (PREDECESSORS)
+681	DELETE			613	species	K_excised	EXCISED (PREDECESSORS)
+682	DELETE			614	facilitating	K_excised	EXCISED (PREDECESSORS)
+683	DELETE			615	the	K_excised	EXCISED (PREDECESSORS)
+684	DELETE			616	function	K_excised	EXCISED (PREDECESSORS)
+685	DELETE			617	of	K_excised	EXCISED (PREDECESSORS)
+686	DELETE			618	the	K_excised	EXCISED (PREDECESSORS)
+687	DELETE			619	One	K_excised	EXCISED (PREDECESSORS)
+688	DELETE			620	While	K_excised	EXCISED (PREDECESSORS)
+689	DELETE			621	the	K_excised	EXCISED (PREDECESSORS)
+690	DELETE			622	others	K_excised	EXCISED (PREDECESSORS)
+691	DELETE			623	experienced	K_excised	EXCISED (PREDECESSORS)
+692	DELETE			624	this	K_excised	EXCISED (PREDECESSORS)
+693	DELETE			625	in	K_excised	EXCISED (PREDECESSORS)
+694	DELETE			626	a	K_excised	EXCISED (PREDECESSORS)
+695	DELETE			627	very	K_excised	EXCISED (PREDECESSORS)
+696	DELETE			628	general	K_excised	EXCISED (PREDECESSORS)
+697	DELETE			629	way	K_excised	EXCISED (PREDECESSORS)
+698	DELETE			630	your	K_excised	EXCISED (PREDECESSORS)
+699	DELETE			631	experience	K_excised	EXCISED (PREDECESSORS)
+700	DELETE			632	is	K_excised	EXCISED (PREDECESSORS)
+701	DELETE			633	far	K_excised	EXCISED (PREDECESSORS)
+702	DELETE			634	more	K_excised	EXCISED (PREDECESSORS)
+703	DELETE			635	specific	K_excised	EXCISED (PREDECESSORS)
+704	DELETE			636	vis-a-vis	K_excised	EXCISED (PREDECESSORS)
+705	DELETE			637	Love	K_excised	EXCISED (PREDECESSORS)
+706	DELETE			638	Apropos	K_excised	EXCISED (TRINITY)
+707	DELETE			639	she	K_excised	EXCISED (TRINITY)
+708	DELETE			640	entered	K_excised	EXCISED (TRINITY)
+709	DELETE			641	the	K_excised	EXCISED (TRINITY)
+710	DELETE			642	Matrix	K_excised	EXCISED (TRINITY)
+711	DELETE			643	to	K_excised	EXCISED (TRINITY)
+712	DELETE			644	save	K_excised	EXCISED (TRINITY)
+713	DELETE			645	your	K_excised	EXCISED (TRINITY)
+714	DELETE			646	life	K_excised	EXCISED (TRINITY)
+715	DELETE			647	at	K_excised	EXCISED (TRINITY)
+716	DELETE			648	the	K_excised	EXCISED (TRINITY)
+717	DELETE			649	cost	K_excised	EXCISED (TRINITY)
+718	DELETE			650	of	K_excised	EXCISED (TRINITY)
+719	DELETE			651	her	K_excised	EXCISED (TRINITY)
+720	DELETE			652	own	K_excised	EXCISED (TRINITY)
+721	DELETE			653	Which	K_excised	EXCISED (DOORS)
+722	DELETE			654	brings	K_excised	EXCISED (DOORS)
+723	DELETE			655	us	K_excised	EXCISED (DOORS)
+724	DELETE			656	at	K_excised	EXCISED (DOORS)
+725	DELETE			657	last	K_excised	EXCISED (DOORS)
+726	DELETE			658	to	K_excised	EXCISED (DOORS)
+727	DELETE			659	the	K_excised	EXCISED (DOORS)
+728	DELETE			660	moment	K_excised	EXCISED (DOORS)
+729	DELETE			661	of	K_excised	EXCISED (DOORS)
+730	DELETE			662	truth	K_excised	EXCISED (DOORS)
+731	DELETE			663	wherein	K_excised	EXCISED (DOORS)
+732	DELETE			664	the	K_excised	EXCISED (DOORS)
+733	DELETE			665	fundamental	K_excised	EXCISED (DOORS)
+734	DELETE			666	flaw	K_excised	EXCISED (DOORS)
+735	DELETE			667	is	K_excised	EXCISED (DOORS)
+736	DELETE			668	ultimately	K_excised	EXCISED (DOORS)
+737	DELETE			669	expressed	K_excised	EXCISED (DOORS)
+738	DELETE			670	and	K_excised	EXCISED (DOORS)
+739	DELETE			671	the	K_excised	EXCISED (DOORS)
+740	DELETE			672	anomaly	K_excised	EXCISED (DOORS)
+741	DELETE			673	revealed	K_excised	EXCISED (DOORS)
+742	DELETE			674	as	K_excised	EXCISED (DOORS)
+743	DELETE			675	both	K_excised	EXCISED (DOORS)
+744	DELETE			676	beginning	K_excised	EXCISED (DOORS)
+745	DELETE			677	and	K_excised	EXCISED (DOORS)
+746	DELETE			678	end	K_excised	EXCISED (DOORS)
+747	DELETE			679	There	K_excised	EXCISED (DOORS)
+748	DELETE			680	are	K_excised	EXCISED (DOORS)
+749	DELETE			681	two	K_excised	EXCISED (DOORS)
+750	DELETE			682	doors	K_excised	EXCISED (DOORS)
+751	DELETE			683	the	K_excised	EXCISED (DOORS)
+752	DELETE			684	door	K_excised	EXCISED (DOORS)
+753	DELETE			685	on	K_excised	EXCISED (DOORS)
+754	DELETE			686	your	K_excised	EXCISED (DOORS)
+755	DELETE			687	right	K_excised	EXCISED (DOORS)
+756	DELETE			688	will	K_excised	EXCISED (DOORS)
+757	DELETE			689	take	K_excised	EXCISED (DOORS)
+758	DELETE			690	you	K_excised	EXCISED (DOORS)
+759	DELETE			691	to	K_excised	EXCISED (DOORS)
+760	DELETE			692	the	K_excised	EXCISED (DOORS)
+761	DELETE			693	Source	K_excised	EXCISED (DOORS)
+762	DELETE			694	and	K_excised	EXCISED (DOORS)
+763	DELETE			695	the	K_excised	EXCISED (DOORS)
+764	DELETE			696	salvation	K_excised	EXCISED (DOORS)
+765	DELETE			697	of	K_excised	EXCISED (DOORS)
+766	DELETE			698	Zion	K_excised	EXCISED (DOORS)
+767	DELETE			699	The	K_excised	EXCISED (DOORS)
+768	DELETE			700	door	K_excised	EXCISED (DOORS)
+769	DELETE			701	to	K_excised	EXCISED (DOORS)
+770	DELETE			702	your	K_excised	EXCISED (DOORS)
+771	DELETE			703	left	K_excised	EXCISED (DOORS)
+772	DELETE			704	leads	K_excised	EXCISED (DOORS)
+773	DELETE			705	back	K_excised	EXCISED (DOORS)
+774	DELETE			706	to	K_excised	EXCISED (DOORS)
+775	DELETE			707	the	K_excised	EXCISED (DOORS)
+776	DELETE			708	Matrix	K_excised	EXCISED (DOORS)
+777	DELETE			709	to	K_excised	EXCISED (DOORS)
+778	DELETE			710	her	K_excised	EXCISED (DOORS)
+779	DELETE			711	and	K_excised	EXCISED (DOORS)
+780	DELETE			712	to	K_excised	EXCISED (DOORS)
+781	DELETE			713	the	K_excised	EXCISED (DOORS)
+782	DELETE			714	end	K_excised	EXCISED (DOORS)
+783	DELETE			715	of	K_excised	EXCISED (DOORS)
+784	DELETE			716	your	K_excised	EXCISED (DOORS)
+785	DELETE			717	species	K_excised	EXCISED (DOORS)
+786	DELETE			718	As	K_excised	EXCISED (DOORS)
+787	DELETE			719	you	K_excised	EXCISED (DOORS)
+788	DELETE			720	adequately	K_excised	EXCISED (DOORS)
+789	DELETE			721	put	K_excised	EXCISED (DOORS)
+790	DELETE			722	the	K_excised	EXCISED (DOORS)
+791	DELETE			723	problem	K_excised	EXCISED (DOORS)
+792	DELETE			724	is	K_excised	EXCISED (DOORS)
+793	DELETE			725	choice	K_excised	EXCISED (DOORS)
+794	DELETE			726	But	K_excised	EXCISED (DOORS)
+795	DELETE			727	we	K_excised	EXCISED (DOORS)
+796	DELETE			728	already	K_excised	EXCISED (DOORS)
+797	DELETE			729	know	K_excised	EXCISED (DOORS)
+798	DELETE			730	what	K_excised	EXCISED (DOORS)
+799	DELETE			731	you	K_excised	EXCISED (DOORS)
+800	DELETE			732	are	K_excised	EXCISED (DOORS)
+801	DELETE			733	going	K_excised	EXCISED (DOORS)
+802	DELETE			734	to	K_excised	EXCISED (DOORS)
+803	DELETE			735	do	K_excised	EXCISED (DOORS)
+804	DELETE			736	don't	K_excised	EXCISED (DOORS)
+805	DELETE			737	we	K_excised	EXCISED (DOORS)
+806	DELETE			738	Already	K_excised	EXCISED (CHAIN)
+807	DELETE			739	I	K_excised	EXCISED (CHAIN)
+808	DELETE			740	can	K_excised	EXCISED (CHAIN)
+809	DELETE			741	see	K_excised	EXCISED (CHAIN)
+810	DELETE			742	the	K_excised	EXCISED (CHAIN)
+811	DELETE			743	chain	K_excised	EXCISED (CHAIN)
+812	DELETE			744	reaction	K_excised	EXCISED (CHAIN)
+813	DELETE			745	the	K_excised	EXCISED (CHAIN)
+814	DELETE			746	chemical	K_excised	EXCISED (CHAIN)
+815	DELETE			747	precursors	K_excised	EXCISED (CHAIN)
+816	DELETE			748	that	K_excised	EXCISED (CHAIN)
+817	DELETE			749	signal	K_excised	EXCISED (CHAIN)
+818	DELETE			750	the	K_excised	EXCISED (CHAIN)
+819	DELETE			751	onset	K_excised	EXCISED (CHAIN)
+820	DELETE			752	of	K_excised	EXCISED (CHAIN)
+821	DELETE			753	an	K_excised	EXCISED (CHAIN)
+822	DELETE			754	emotion	K_excised	EXCISED (CHAIN)
+823	DELETE			755	designed	K_excised	EXCISED (CHAIN)
+824	DELETE			756	specifically	K_excised	EXCISED (CHAIN)
+825	DELETE			757	to	K_excised	EXCISED (CHAIN)
+826	DELETE			758	overwhelm	K_excised	EXCISED (CHAIN)
+827	DELETE			759	logic	K_excised	EXCISED (CHAIN)
+828	DELETE			760	and	K_excised	EXCISED (CHAIN)
+829	DELETE			761	reason	K_excised	EXCISED (CHAIN)
+830	DELETE			762	an	K_excised	EXCISED (CHAIN)
+831	DELETE			763	emotion	K_excised	EXCISED (CHAIN)
+832	DELETE			764	that	K_excised	EXCISED (CHAIN)
+833	DELETE			765	is	K_excised	EXCISED (CHAIN)
+834	DELETE			766	already	K_excised	EXCISED (CHAIN)
+835	DELETE			767	blinding	K_excised	EXCISED (CHAIN)
+836	DELETE			768	you	K_excised	EXCISED (CHAIN)
+837	DELETE			769	from	K_excised	EXCISED (CHAIN)
+838	DELETE			770	the	K_excised	EXCISED (CHAIN)
+839	DELETE			771	simple	K_excised	EXCISED (CHAIN)
+840	DELETE			772	and	K_excised	EXCISED (CHAIN)
+841	DELETE			773	obvious	K_excised	EXCISED (CHAIN)
+842	DELETE			774	truth	K_excised	EXCISED (CHAIN)
+843	DELETE			775	she	K_excised	EXCISED (CHAIN)
+844	DELETE			776	is	K_excised	EXCISED (CHAIN)
+845	DELETE			777	going	K_excised	EXCISED (CHAIN)
+846	DELETE			778	to	K_excised	EXCISED (CHAIN)
+847	DELETE			779	die	K_excised	EXCISED (CHAIN)
+848	DELETE			780	and	K_excised	EXCISED (CHAIN)
+849	DELETE			781	there	K_excised	EXCISED (CHAIN)
+850	DELETE			782	is	K_excised	EXCISED (CHAIN)
+851	DELETE			783	nothing	K_excised	EXCISED (CHAIN)
+852	DELETE			784	you	K_excised	EXCISED (CHAIN)
+853	DELETE			785	can	K_excised	EXCISED (CHAIN)
+854	DELETE			786	do	K_excised	EXCISED (CHAIN)
+855	DELETE			787	to	K_excised	EXCISED (CHAIN)
+856	DELETE			788	stop	K_excised	EXCISED (CHAIN)
+857	DELETE			789	it	K_excised	EXCISED (CHAIN)
+858	DELETE			790	Hope	K_excised	EXCISED (HOPE)
+859	DELETE			791	It	K_excised	EXCISED (HOPE)
+860	DELETE			792	is	K_excised	EXCISED (HOPE)
+861	DELETE			793	the	K_excised	EXCISED (HOPE)
+862	DELETE			794	quintessential	K_excised	EXCISED (HOPE)
+863	DELETE			795	human	K_excised	EXCISED (HOPE)
+864	DELETE			796	delusion	K_excised	EXCISED (HOPE)
+865	DELETE			797	simultaneously	K_excised	EXCISED (HOPE)
+866	DELETE			798	the	K_excised	EXCISED (HOPE)
+867	DELETE			799	source	K_excised	EXCISED (HOPE)
+868	DELETE			800	of	K_excised	EXCISED (HOPE)
+869	DELETE			801	your	K_excised	EXCISED (HOPE)
+870	DELETE			802	greatest	K_excised	EXCISED (HOPE)
+871	DELETE			803	strength	K_excised	EXCISED (HOPE)
+872	DELETE			804	and	K_excised	EXCISED (HOPE)
+873	DELETE			805	your	K_excised	EXCISED (HOPE)
+874	DELETE			806	greatest	K_excised	EXCISED (HOPE)
+875	DELETE			807	weakness	K_excised	EXCISED (HOPE)
+876	DELETE			808	If	K_excised	EXCISED (FAREWELL)
+877	DELETE			809	I	K_excised	EXCISED (FAREWELL)
+878	DELETE			810	were	K_excised	EXCISED (FAREWELL)
+879	DELETE			811	you	K_excised	EXCISED (FAREWELL)
+880	DELETE			812	I	K_excised	EXCISED (FAREWELL)
+881	DELETE			813	would	K_excised	EXCISED (FAREWELL)
+882	DELETE			814	hope	K_excised	EXCISED (FAREWELL)
+883	DELETE			815	that	K_excised	EXCISED (FAREWELL)
+884	DELETE			816	we	K_excised	EXCISED (FAREWELL)
+885	DELETE			817	don't	K_excised	EXCISED (FAREWELL)
+886	DELETE			818	meet	K_excised	EXCISED (FAREWELL)
+887	DELETE			819	again	K_excised	EXCISED (FAREWELL)
+888	INSERT	321	good			K_signoff	CREATOR_INSERTION: farewell sign-off
+889	INSERT	322	luck			K_signoff	CREATOR_INSERTION: farewell sign-off
+890	INSERT	323	nevertheless			K_signoff	CREATOR_INSERTION: farewell sign-off
+891	INSERT	324	i			K_signoff	CREATOR_INSERTION: farewell sign-off
+892	INSERT	325	really			K_signoff	CREATOR_INSERTION: farewell sign-off
+893	INSERT	326	hope			K_signoff	CREATOR_INSERTION: farewell sign-off
+894	INSERT	327	youre			K_signoff	CREATOR_INSERTION: farewell sign-off
+895	INSERT	328	the			K_signoff	CREATOR_INSERTION: farewell sign-off
+896	INSERT	329	one			K_signoff	CREATOR_INSERTION: farewell sign-off
+897	INSERT	330	ciao			K_signoff	CREATOR_INSERTION: farewell sign-off
+898	INSERT	331	bella			K_signoff	CREATOR_INSERTION: farewell sign-off
+899	INSERT	332	o			K_signoff	CREATOR_INSERTION: farewell sign-off

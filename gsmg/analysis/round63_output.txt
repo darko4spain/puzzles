@@ -1,0 +1,114 @@
+
+====================================================================================================
+1. MESSAGE #8446 — exact source and decode
+====================================================================================================
+#8446 2023-02-23 23:20:03 UTC  CREATOR  tokens 161 (8-bit, single spaces)  reply_to=None
+edited flag 2023-12-02T17:47:40  == a reaction timestamp: True
+decode = reverse the entire bitstream (equivalently: reverse each byte, then the byte order):
+  yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyangwewontgiveawaythepassworditsinfrontofyoureyesbutyourenotseeingitverylaststepisatruegiveawaypromised
+segmentation (ours; the message has no separators):  yellow blue primes | matrix sum list | last words before archi choice | yin yang | we wont give away the password | its in front of your eyes but youre not seeing it | very last step is a true giveaway | promised
+
+export artifact check: creator messages flagged edited 231, flag == a reaction time 134; all messages 9539, coinciding 5238
+
+====================================================================================================
+2. CREATOR TIMELINE FOR THE ROADMAP TERMS (exact text, ids, UTC) + the solver messages they answer
+====================================================================================================
+#1710 2020-01-14 10:38:06 CREATOR reply_to=None  'Roses are White but often Red.\nYellow has a number and so does Blue.\nGo back to the first puzzle piece without further ado.\n\nIt might have shown you only one door, beware that the rabbits nest may contain a whole lot more.\n\nHush hush.'
+#4101 2020-05-21 02:36:25 solver  reply_to=1710  'first piece is a zero piece? hard to count all steps. in usual talking first mean first, but in puzzle first is a "crypto logic", and rabbit is a zero step. so strange to understand a "the first piece" of. huh huh.'
+#4105 2020-05-21 06:12:59 CREATOR reply_to=None  'First or zero'
+#5963 2021-03-01 11:34:22 solver  reply_to=None  'just say which primes 2,3,5,7 we need use'
+#5966 2021-03-01 11:34:42 CREATOR reply_to=None  'You are at the prime part already???'
+#5969 2021-03-01 11:35:15 CREATOR reply_to=None  "Oh wait, shouldn't have said that. That might have been a hint 🤔."
+#6049 2021-03-01 11:50:14 solver  reply_to=None  'RETURN TO THE SOURCE CODES ALLOWING A TEMPORARY DISSEMINATION OF THE CODE YOU HOPEFULLY CARRY \nREINSERTING THE PRIME'
+#6508 2021-03-14 15:12:04 solver  reply_to=6491  "So don't you think it's time for a hint on matrixsumlist?"
+#6509 2021-03-14 15:19:29 CREATOR reply_to=6508  'I gave an unforseen hint already 🤷\u200d♂'
+#7957 2021-12-12 19:25:33 solver  reply_to=None  "If you want a real lead, figure out why the 'b' s in dbbib follow a prime pattern from 1-11, then with slight adjustment still follow that pattern up to 83"
+#7964 2021-12-12 19:45:37 solver  reply_to=None  'All the remaining sections are chunks consisting of prime numbers'
+#7981 2021-12-23 04:54:18 solver  reply_to=7978  'Sorry my bad, the b is on prime'
+#8000 2021-12-26 20:18:32 CREATOR reply_to=None  'The previous "there is another door hint" is still a thing. We\'re not sure if anyone has found another door so far, and we can\'t check that... We\'ve seen prime numbers being mentioned; well, that is definitely an aspect which is required to proceed. Furthermore, along the way, some characters need to be \'zeroed out\'.. Best of luck and happy holidays! 🥂'
+#8330 2023-01-09 10:10:46 CREATOR reply_to=None  'At least prime number is very important to get any further.'
+#8434 2023-02-02 05:18:43 solver  reply_to=8433  'this is about qr code and now you dont need it 😆 just start checking matrix from 101 room, you need to start from here NEO, room is fefefe and you will have sumlist...  😆  40585734329412479690520338541901772425587069158131163878976.  in the first phase, four zeros were omitted from the matrix xD'
+#8438 2023-02-02 14:47:18 CREATOR reply_to=8436  "I'm staying out of this one 😅"
+#8440 2023-02-14 03:06:41 solver  reply_to=None  'Any hints?'
+#8448 2023-02-25 03:58:12 solver  reply_to=None  'reversed binary: yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyangwewontgiveawaythepassworditsinfrontofyoureyesbutyourenotseeingitverylaststepisatruegiveawaypromised'
+#8450 2023-02-25 03:59:10 solver  reply_to=None  'if I recall the biggest problem is still "matrix sum list" so this hint doesn\'t help much'
+#8483 2023-04-08 02:53:03 CREATOR reply_to=8448  '👆🤷\u200d♂'
+#9599 2023-08-06 12:12:13 CREATOR reply_to=None  'Probably the last hint:\n\nOnce you hit a "ying yang", you\'ll be able to solve it the same day.'
+#9621 2023-08-06 12:43:54 CREATOR reply_to=9616  "To answer your question 'fully', from here on, high likely no hints anymore. But if somehow you all can't solve it from here in the next few years (which I deem unlikely given the state of the solving process), then I might feel the need to give an additional hint, as I couldn't happily live with the idea that some would think that this was a scam. Note, that I hope not to have to give another hint as it would probably be a give away. Good luck to you all!"
+#39224 2025-04-28 16:57:17 CREATOR reply_to=None  "Did anyone found yingyang? I don't think so, you guys are so smart, when yingyang is reached, 2 hours max."
+#39225 2025-04-28 16:57:38 solver  reply_to=None  '@SoWut We have not even figured out "prime" yet...'
+#39233 2025-04-28 17:00:12 solver  reply_to=39224  'is yinyang found after decoding an AES ciphertext?'
+#39237 2025-04-28 17:01:36 CREATOR reply_to=39233  'It’s the next phase, but I await the day someone finally gets there.'
+#60314 2026-03-04 01:30:47 CREATOR reply_to=None  'I only need to look at the address. If any of you reaches the next phase, the price is taken in no-time.'
+
+all messages mentioning "prime" in #7900-#7999: [(7957, 'solver'), (7961, 'solver'), (7964, 'solver'), (7965, 'solver'), (7968, 'solver'), (7981, 'solver')]  (all are the DBBI prime-pattern thread)
+
+====================================================================================================
+3. FE PROJECTIONS AS PRIME-WEIGHTED MATRICES (25-prime schedule fixed unless stated)
+====================================================================================================
+
+brightness (FE = 0-bit, with yellow):  blue-side 490  other 570  total 1060
+   blue-side rows [13, 68, 53, 71, 17, 0, 59, 2, 96, 41, 0, 43, 19, 8]
+   blue-side cols [2, 36, 81, 59, 71, 102, 0, 53, 43, 0, 36, 0, 0, 7]
+   other     rows [11, 0, 0, 0, 83, 164, 47, 102, 0, 79, 61, 0, 23, 0]
+   other     cols [0, 0, 0, 0, 73, 0, 176, 61, 0, 106, 67, 47, 29, 11]
+
+blue channel (FE = b, with blue):  blue-side 563  other 497  total 1060
+   blue-side rows [13, 68, 53, 71, 17, 0, 59, 75, 96, 41, 0, 43, 19, 8]
+   blue-side cols [2, 36, 81, 59, 144, 102, 0, 53, 43, 0, 36, 0, 0, 7]
+   other     rows [11, 0, 0, 0, 83, 164, 47, 29, 0, 79, 61, 0, 23, 0]
+   other     cols [0, 0, 0, 0, 0, 0, 176, 61, 0, 106, 67, 47, 29, 11]
+
+hue names only (FE excluded, primes kept):  blue-side 490  other 497  total 987
+   blue-side rows [13, 68, 53, 71, 17, 0, 59, 2, 96, 41, 0, 43, 19, 8]
+   blue-side cols [2, 36, 81, 59, 71, 102, 0, 53, 43, 0, 36, 0, 0, 7]
+   other     rows [11, 0, 0, 0, 83, 164, 47, 29, 0, 79, 61, 0, 23, 0]
+   other     cols [0, 0, 0, 0, 0, 0, 176, 61, 0, 106, 67, 47, 29, 11]
+
+FE removed before primes (24 markers):  blue-side 484  other 479  total 963
+   blue-side rows [13, 68, 53, 71, 17, 0, 59, 2, 90, 41, 0, 43, 19, 8]
+   blue-side cols [2, 36, 81, 59, 71, 96, 0, 53, 43, 0, 36, 0, 0, 7]
+   other     rows [11, 0, 0, 0, 79, 156, 47, 29, 0, 73, 61, 0, 23, 0]
+   other     cols [0, 0, 0, 0, 0, 0, 162, 61, 0, 102, 67, 47, 29, 11]
+
+brightness vs blue-channel: blue matrices differ at [(7, 4, 73)]; other matrices differ at [(7, 4, -73)]  -> exactly one weighted cell
+prime-weighted 25-marker matrix (row-major; 0 = no marker; * = FE):
+     .    .    .    .    .   13    .    .    .    .    .    .    .   11 
+     .    .   37    .    .    .    .    .    .    .   31    .    .    . 
+     .    .    .    .    .    .    .   53    .    .    .    .    .    . 
+     .    .    .    .   71    .    .    .    .    .    .    .    .    . 
+     .   17    .    .    .    .    .    .    .   83    .    .    .    . 
+     .    .    .    .    .    .   97    .    .    .   67    .    .    . 
+     .    .    .   59    .    .    .    .    .    .    .   47    .    . 
+     2    .    .    .   73*   .    .    .    .    .    .    .   29    . 
+     .    .    .    .    .   89    .    .    .    .    .    .    .    7 
+     .    .   41    .    .    .   79    .    .    .    .    .    .    . 
+     .    .    .    .    .    .    .   61    .    .    .    .    .    . 
+     .    .    .    .    .    .    .    .   43    .    .    .    .    . 
+     .   19    .    .    .    .    .    .    .   23    .    .    .    . 
+     .    .    3    .    .    .    .    .    .    .    5    .    .    . 
+
+DBBI (91 letters) prime-slot parses (B=b, Y=be): ['BBBBYBBBYYBBBBYBBYYBBYB', 'BBBBYBBBYYBBBBYBBYYBBYY']
+  brightness, 25 primes (FE with yellow)         seq BBBBYBBBYYBBBBYBBYYBYYY  matches a DBBI parse: False  blue/yellow prime sums (490, 570)
+  blue channel, 25 primes (FE with blue)         seq BBBBYBBBYYBBBBYBBYYBBYY  matches a DBBI parse: True   blue/yellow prime sums (563, 497)
+  FE ignored, 24 primes                          seq BBBBYBBBYYBBBBYBBYYBYYB  matches a DBBI parse: False  blue/yellow prime sums (484, 479)
+  per byte, 24 primes, any blue-channel marker   seq BBBBYBBBYYBBBBYBBYYBBYB  matches a DBBI parse: True   blue/yellow prime sums (557, 406)
+
+====================================================================================================
+4. POSTER INFORMATION BUDGET — what is free, what is redundant, what is consumed
+====================================================================================================
+grid palette: {(0, 0, 0): 488934, (255, 255, 255): 467550, (63, 72, 204): 83700, (255, 242, 0): 50400, (254, 254, 254): 5625}
+footer line colour (237, 28, 36);  palette match (Windows Paint defaults, from reference memory): [((255, 255, 255), 'Paint White'), ((0, 0, 0), 'Paint Black'), ((63, 72, 204), 'Paint Indigo'), ((255, 242, 0), 'Paint Yellow'), ((254, 254, 254), 'NOT a Paint default'), ((237, 28, 36), 'Paint Red')]
+URL bits: 192 + 4 padding (s192-195 = centre 2x2 [(6, 6), (7, 6), (7, 7), (6, 7)]) — consumed by phase 1
+24 marker colours == URL LSBs: True  -> 0 free bits;  marker positions s=8k+7: 0 free bits (schedule)
+FE position: 86 zero-bit candidates = 6.43 bits a priori; DBBI serial (slot 20|21) leaves 7 -> 2.81 bits; + marker lattice leaves 3 (155,157,163) -> 1.58 bits; DBBI per-byte + lattice leaves 1 -> 0 bits
+grid region 1047x1047 = 1096209 px; palette total 1096209 -> nothing else is drawn on the grid (incl. the 4 padding cells); image (1048, 1556): everything else (footer line from y=1047) lies outside the grid
+
+====================================================================================================
+5. THE "matrixsumlist" FIELD ON THE PAGE + TELEGRAM PROVENANCE
+====================================================================================================
+longest lower-case ASCII a/b run after the first field: offset 91, length 104 = 8 x 13, decodes to 'matrixsumlist'
+  bits beyond the label: 0;  preceding field (DBBI) length 91;  next char 'f'
+Telegram export starts 2019-04-20 06:55:02; first "matrixsumlist" mention #6508 2021-03-14 15:12:04; total mentions 300
+creator messages containing "hint" from #5969 to #6509: [(5969, "Oh wait, shouldn't have said that. That might have been a hint 🤔."), (6252, 'No hints 🤡'), (6509, 'I gave an unforseen hint already 🤷\u200d♂')]
+#5963 asker == #6508 asker: False;  #6508 asker == #8448 (roadmap decode) asker: True

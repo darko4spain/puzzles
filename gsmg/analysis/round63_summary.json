@@ -1,0 +1,75 @@
+{
+ "roadmap": "yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyangwewontgiveawaythepassworditsinfrontofyoureyesbutyourenotseeingitverylaststepisatruegiveawaypromised",
+ "prime_context_8000": [
+  7957,
+  7961,
+  7964,
+  7965,
+  7968,
+  7981
+ ],
+ "projections": {
+  "brightness (FE = 0-bit, with yellow)": {
+   "blue": 490,
+   "other": 570
+  },
+  "blue channel (FE = b, with blue)": {
+   "blue": 563,
+   "other": 497
+  },
+  "hue names only (FE excluded, primes kept)": {
+   "blue": 490,
+   "other": 497
+  },
+  "FE removed before primes (24 markers)": {
+   "blue": 484,
+   "other": 479
+  }
+ },
+ "dbbi_consistency": {
+  "brightness, 25 primes (FE with yellow)": {
+   "seq": "BBBBYBBBYYBBBBYBBYYBYYY",
+   "matches": false,
+   "sums": [
+    490,
+    570
+   ]
+  },
+  "blue channel, 25 primes (FE with blue)": {
+   "seq": "BBBBYBBBYYBBBBYBBYYBBYY",
+   "matches": true,
+   "sums": [
+    563,
+    497
+   ]
+  },
+  "FE ignored, 24 primes": {
+   "seq": "BBBBYBBBYYBBBBYBBYYBYYB",
+   "matches": false,
+   "sums": [
+    484,
+    479
+   ]
+  },
+  "per byte, 24 primes, any blue-channel marker": {
+   "seq": "BBBBYBBBYYBBBBYBBYYBBYB",
+   "matches": true,
+   "sums": [
+    557,
+    406
+   ]
+  }
+ },
+ "palette": {
+  "(255, 255, 255)": 467550,
+  "(0, 0, 0)": 488934,
+  "(63, 72, 204)": 83700,
+  "(255, 242, 0)": 50400,
+  "(254, 254, 254)": 5625
+ },
+ "msl_field": {
+  "offset": 91,
+  "length": 104,
+  "text": "matrixsumlist"
+ }
+}

@@ -167,6 +167,11 @@ Arrows to a §12 item from below the line always pass through at least one of
 
 ## 3. The seven-phrase roadmap, reconstructed from the original message
 
+> **[ROUND-63 erratum]** Two statements below are corrected in `round63-roadmap.md` §1. The decoded text itself says
+> "very last **step**", so "step" is the creator's word, not only the solvers'. The creator also answered the posted decode
+> (#8483, 2023-04-08, '👆🤷‍♂' in reply to #8448), so the message did get a creator response. The finding that items 1–4 are
+> ordered only by reading order still stands.
+
 Original artifact: Telegram msg **8446**, 2023-02-23, 'Jrk Bgrt' — 161 space-separated
 8-bit groups, **no accompanying text, no reply-to, no framing** (nearest prior context:
 a solver's "Any hints?" ten days earlier). Independently re-decoded this audit:
